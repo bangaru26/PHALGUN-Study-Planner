@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-11-29T10:40:13+00:00 (UTC)
+Last check: 2026-11-30T11:54:28+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 3 changed; 44 unchanged; 0 baseline; 13 unavailable.
+Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -26,10 +26,14 @@ Summary: 3 changed; 44 unchanged; 0 baseline; 13 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.2 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Nov 28, 2026 (07:49 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Nov 29, 2026 (07:13 UTC). Found a bug ? Created
-- Please donate. Last updated on Nov 28, 2026 (07:49 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Nov 29, 2026 (07:13 UTC). Found a bug ? Created using Sphinx
+- changes Porting to Python 3.14 Notable changes in 3.14.5 What’s New In Python 3.13 Summary –
++ changes Porting to Python 3.14 Notable changes in 3.14.1 Notable changes in 3.14.5 Notable changes in 3.14.10 Notable changes in
+- Porting to Python 3.14 Notable changes in 3.14.5 What’s New In Python 3.13 Summary – Release
++ Notable changes in 3.14.1 Notable changes in 3.14.5 Notable changes in 3.14.10 Notable changes in 3.14.11 What’s New In Python 3.13 Summary – Release
+- non-profit corporation. Please donate. Last updated on Nov 29, 2026 (07:13 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Nov 30, 2026 (11:42 UTC). Found a bug ? Created
+- Please donate. Last updated on Nov 29, 2026 (07:13 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Nov 30, 2026 (11:42 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -39,7 +43,21 @@ Summary: 3 changed; 44 unchanged; 0 baseline; 13 unavailable.
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | Income-tax Act, Rules and CBDT notifications | Income Tax Department / CBDT | [Open source](https://www.incometaxindia.gov.in/notifications) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNCHANGED | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
+| CHANGED — REVIEW REQUIRED | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
+
+### Review required — Indian accounting standards and implementation guidance
+- Previous page excerpt: ICAI - The Institute of Chartered Accountants of India 0 Welcome to ICAI-ASB's New Website! Discover a fresh look and enhanced features ACCOUNTING STANDARDS BOARD Home About Us About ASB Functions/Objectives/Terms of Reference Board Composition Annual Reports Certificate Course About Certificate Course on Ind AS List of Qualified Members Knowledge Dissemination Activities Refresher Courses Details of Past Seminar & Events Other E-Learning Initiatives Educational Videos Publications Accounting St
+- Mapped learning areas to review: Indian Accounting Standards, IFRS/Ind AS, financial reporting and audit
+- Current page excerpt: ICAI - The Institute of Chartered Accountants of India 0 Welcome to ICAI-ASB's New Website! Discover a fresh look and enhanced features ACCOUNTING STANDARDS BOARD Home About Us About ASB Functions/Objectives/Terms of Reference Board Composition Annual Reports Certificate Course About Certificate Course on Ind AS List of Qualified Members Knowledge Dissemination Activities Refresher Courses Details of Past Seminar & Events Other E-Learning Initiatives Educational Videos Publications Accounting St
+- **Detected text differences (for review only):**
+```text
+- Vishal Doshi Vice-Chairman, Accounting Standards Board Forthcoming Events Webinar on "Satisfaction of Performance Obligations - Transfer
++ Vishal Doshi Vice-Chairman, Accounting Standards Board Forthcoming Events Launch of 'Certificate Course on Indian Accounting Standards (Ind AS)' - Online Batch 89 - Starting from 19th December 2026. Webinar on "Satisfact
+- on 30.11.26 from 3:00 PM - 5:00 PM. Launch of 'Certificate Course on Indian Accounting Standards (Ind AS)' - Online Batch 88 - Starting from 28th November 2026 View All About the Board The Accounting Standards
++ on 30.11.26 from 3:00 PM - 5:00 PM. View All About the Board The Accounting Standards
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
 | UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
@@ -82,16 +100,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.274 Übersetzungen – 2.802 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.305 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.274 Übersetzungen – 2.802 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.305 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:01 to look out [from the outside] herausblicken [geh.]
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:24 to get one's share etw. [Akk.] abbekommen [seinen
-- verifiziert Zeit Englisch Deutsch Geprüft von 10:01 to look out [from the outside] herausblicken [geh.] [von außen beobachtet] sun jpx 10:01 to peer out [from the outside] herausschauen [von außen beobachtet] sun jpx 10:
-+ verifiziert Zeit Englisch Deutsch Geprüft von 11:24 to get one's share etw. [Akk.] abbekommen [seinen Teil] bom joe 11:24
-- talk about sth. sich [Akk.] über etw. [Akk.] unterhalten cap sun 09:24 fish T striped betta [Am.] [Betta bellica] Schlanker streitbarer Kampffisch {m} pol akt Voice: to burn by Sasha Truppenluftabwehr by Tuffel
-+ von 11:24 to get one's share etw. [Akk.] abbekommen [seinen Teil] bom joe 11:24 tech. to fit sth. [cover, cap, housing] etw. [Akk.] aufsetzen nit joe 11:24 tech. to position sth. (in place) etw. [Akk.] aufsetzen nit joe 
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.305 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.320 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.305 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.320 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:24 to get one's share etw. [Akk.] abbekommen [seinen Teil] bom joe 11:24 tech. to fit sth. [cover, cap, housing] etw. [Akk.] aufsetzen nit joe 11:24 tech. to posit
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 12:40 ling. non-native speaker [of a language] Nichtmuttersprachler {m} ely 11:14 fish T Malawi blue cichlid [Maylandia zebra, syn.: Pseudotropheus zebra, Metriaclima
+- SSR> Hal joe Voice: to burn by Sasha Gesellschaftssekretär by Tuffel 1.570.322 more » Alle Wörterbücher |
++ {m} pol Wen Voice: to burn by Sasha (beruflicher) Aufstieg by Halmafelix 1.570.340 more » Alle Wörterbücher |
+- joe Voice: to burn by Sasha Gesellschaftssekretär by Tuffel 1.570.322 more » Alle Wörterbücher | Weitere Einträge »
++ Voice: to burn by Sasha (beruflicher) Aufstieg by Halmafelix 1.570.340 more » Alle Wörterbücher | Weitere Einträge »
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -100,7 +118,21 @@ Found
 | UNCHANGED | Natural conversation video lessons | Easy Languages | [Open source](https://www.youtube.com/@EasyLanguages) |
 | UNAVAILABLE | Bilingual dictionary and pronunciation | Collins Dictionary | [Open source](https://www.collinsdictionary.com/) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNCHANGED | Institute of Risk Management qualifications and syllabi | Institute of Risk Management (IRM) | [Open source](https://www.theirm.org/qualifications/) |
+| CHANGED — REVIEW REQUIRED | Institute of Risk Management qualifications and syllabi | Institute of Risk Management (IRM) | [Open source](https://www.theirm.org/qualifications/) |
+
+### Review required — Institute of Risk Management qualifications and syllabi
+- Previous page excerpt: IRM Qualifications | Risk Management Qualifications | Certificates and Diploma Join Our Free Mailing Lists Sign up to our free mailing lists today to get the latest risk management updates straight to your inbox. Options include: Qualifications updates Training opportunities Event announcements Membership news Subscribe Now Search IRM Login Email address / Username Password Forgotten your password? Forgotten your username? Login Username is required Password is required Not Registered? Register 
+- Mapped learning areas to review: IRM all qualification stages, enterprise risk management, risk governance, risk assurance
+- Current page excerpt: IRM Qualifications | Risk Management Qualifications | Certificates and Diploma Join Our Free Mailing Lists Sign up to our free mailing lists today to get the latest risk management updates straight to your inbox. Options include: Qualifications updates Training opportunities Event announcements Membership news Subscribe Now Search IRM Login Email address / Username Password Forgotten your password? Forgotten your username? Login Username is required Password is required Not Registered? Register 
+- **Detected text differences (for review only):**
+```text
+- Risk Management IRM Award in Managing Organisational Risks OFQUAL REGULATED : Level 5 - International Certificate
++ Risk Management IRM Award in Managing Organisational Risks International Certificate in Operational Risk Management OFQUAL REGULATED : Level 5 - International Certificate
+- : Level 5 - International Certificate in Enterprise Risk Management Level 4 - International Certificate in Operational Risk Management Training Training Bundle Training e-Learning Virtual
++ : Level 5 - International Certificate in Enterprise Risk Management Training Training Bundle Training e-Learning Virtual
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | Certified Internal Auditor (CIA) certification and exam syllabus | The Institute of Internal Auditors (The IIA) | [Open source](https://www.theiia.org/en/certifications/cia/) |
 | UNCHANGED | Certification in Risk Management Assurance (CRMA) | The Institute of Internal Auditors (The IIA) | [Open source](https://www.theiia.org/en/certifications/crma/) |
 | UNCHANGED | Certified Information Security Manager (CISM) exam content outline | ISACA | [Open source](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) |
