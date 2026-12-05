@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-04T03:20:18+00:00 (UTC)
+Last check: 2026-12-05T10:55:36+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
+Summary: 6 changed; 40 unchanged; 0 baseline; 14 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -20,16 +20,10 @@ Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
 - Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
 - **Detected text differences (for review only):**
 ```text
-- Stay ahead with real-time notifications and critical announcements 06 Nov 2026 News Circular CBDT has notified that
-+ Stay ahead with real-time notifications and critical announcements 30 Nov 2026 News Circular CBDT has notified Form
-- 06 Nov 2026 News Circular CBDT has notified that no tax shall be deducted on dividend income paid by an International Financial Services Centre (IFSC) unit engaged in aircraft leasing to another IFSC unit engaged in airc
-+ 30 Nov 2026 News Circular CBDT has notified Form No. 180A for the New Development Bank
-- leasing, subject to furnishing the prescribed Form No. 1(N), vide Notification No. 141/2026 dated 4 November 2026,
-+ 2026 News Circular CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notifica
-- the prescribed Form No. 1(N), vide Notification No. 141/2026 dated 4 November 2026, with effect from 1
-+ of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A
-- Form No. 1(N), vide Notification No. 141/2026 dated 4 November 2026, with effect from 1 April 2026,
-+ Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the
+- Stay ahead with real-time notifications and critical announcements 30 Nov 2026 News Circular CBDT has notified
++ Stay ahead with real-time notifications and critical announcements 04 Dec 2026 News Circular CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table
+- the date of publication in the Official Gazette. Click here Read more 27 Nov 2026 News Circular CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Y
++ the date of publication in the Official Gazette. Click here Read more 18 Nov 2026 SMS
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -46,10 +40,10 @@ Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.2 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 02, 2026 (19:17 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 03, 2026 (17:47 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 02, 2026 (19:17 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 03, 2026 (17:47 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 03, 2026 (17:47 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 03, 2026 (17:47 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -67,10 +61,8 @@ Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
 - Current page excerpt: ICAI - The Institute of Chartered Accountants of India 0 Welcome to ICAI-ASB's New Website! Discover a fresh look and enhanced features ACCOUNTING STANDARDS BOARD Home About Us About ASB Functions/Objectives/Terms of Reference Board Composition Annual Reports Certificate Course About Certificate Course on Ind AS List of Qualified Members Knowledge Dissemination Activities Refresher Courses Details of Past Seminar & Events Other E-Learning Initiatives Educational Videos Publications Accounting St
 - **Detected text differences (for review only):**
 ```text
-- Vishal Doshi Vice-Chairman, Accounting Standards Board Forthcoming Events Launch of 'Certificate Course on Indian Accounting Standards
-+ Vishal Doshi Vice-Chairman, Accounting Standards Board Forthcoming Events Webinar on “Contract Modifications, Principal versus Agent Considerations, and Revenue Disclosures” scheduled on 7.12.26 from 4.00-6.00 pm Launch 
-- from time to time. Read More What’s new. Participate in the Online Weekly Accounting Quiz (November
-+ from time to time. Read More What’s new. Illustrative Format of the Practitioner's Report on Independent Validation of the process adopted for implementation of Ind AS Participate in the 86th, 87th and 88th Online Accoun
+- of ICAI from 4 to 10 December 2026 Participate in the Online Weekly Accounting Quiz (November 27, 2026, to December 3, 2026) launched by the Accounting Standards Board. Exposure Draft of Amendments to Ind AS 28
++ of ICAI from 4 to 10 December 2026 Exposure Draft of Amendments to Ind AS 28
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -100,14 +92,29 @@ Found
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+
+### Review required — German learning curriculum
+- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- Mapped learning areas to review: German, pronunciation, listening, conversation
+- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- **Detected text differences (for review only):**
+```text
+- For teachers New every day: our latest content Ein Neuanfang als Schwimmlehrer in Berlin Nach seiner
++ For teachers New every day: our latest content Wie Technologie unser Sexualleben verändert In vielen Ländern haben die Menschen weniger Sex als früher. Digitale Technologien spielen dabei vermutlich eine Rolle. B1 | 04.1
+- Besonders beliebt sind die Schönheitssalons. B2 | 25.11.2026 Zukunftsangst bei der Gen Z Die junge Generation geht auf die Straße. Denn sie findet kaum noch gute Jobs und kann politisch nur wenig mitbestimmen. B1 | 24.11
++ Besonders beliebt sind die Schönheitssalons. B2 | 25.11.2026 Nicos Weg now available in Kiswahili! The new
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNCHANGED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+  - Fetch issue: HTTPError: HTTP Error 418: 
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -116,16 +123,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.409 Übersetzungen – 2.782 neu – 99,8% verifiziert Datum
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.409 Übersetzungen – 2.782 neu – 99,8% verifiziert Datum Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- 1.320.409 Übersetzungen – 2.782 neu – 99,8% verifiziert Datum Englisch Deutsch Geprüft von 12-02 comp. Internet Reopened!
-+ 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 00:07 ling. archaism veraltetes
-- – 99,8% verifiziert Datum Englisch Deutsch Geprüft von 12-02 comp. Internet Reopened! Trojan (horse) Trojaner {m} ely 12-02 geogr. Lower Rhine [usually: the Lower Rhine] Niederrhein {m} [meist: der Niederrhein] bom pol 1
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 00:07 ling. archaism veraltetes Wort {n} Ser 12-03 to put sth. across [very rare] etw. [Akk.] durchsetzen [erfolgreich durchführen] nit pol 12-03 to ramrod sth. [esp.
-- Rhine] Niederrhein {m} [meist: der Niederrhein] bom pol 12-02 geogr. Middle Rhine [usually: the Middle Rhine] Mittelrhein {m} [meist: der Mittelrhein] bom pol 12-02 geogr. Alpine Rhine [usually: the Alpine
-+ rare] etw. [Akk.] durchsetzen [erfolgreich durchführen] nit pol 12-03 to ramrod sth. [esp. Am.] [esp. Can.] [force acceptance] etw. [Akk.] knallhart durchsetzen [ugs.] [erzwingen] nit pol 12-03 to counter sth. with an ar
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 00:07 ling. archaism veraltetes Wort {n} Ser 12-03 to
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:41 law preventive detention Maßnahmenvollzug {m} [österr.] git jpx 11:40 holiday in Türkiye Türkeiurlaub {m} Ger jpx 11:39 to be doing one's nut [coll.] [idiom] to
+- verifiziert Zeit Englisch Deutsch Geprüft von 00:07 ling. archaism veraltetes Wort {n} Ser 12-03 to put sth. across [very rare] etw. [Akk.]
++ ausgerastet sein [ugs.] [Redewendung] Hal jpx 11:05 ling. fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e. g. beans, peas,
+- ling. archaism veraltetes Wort {n} Ser 12-03 to put sth. across [very rare] etw. [Akk.] durchsetzen [erfolgreich
++ fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e. g. beans, peas, etc.] etw.
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -148,16 +155,7 @@ Found
 - Current page excerpt: MIT OpenCourseWare | Free Online Course Materials menu Give Now About OCW Help & Faqs Contact Us GIVE NOW about ocw help & faqs contact us Discover courses, materials, & teaching resources Search Search Explore OR Explore Are you new to OCW? Get Started Looking for teaching materials? Educators Start Here Unlocking knowledge, Empowering Minds. Free lecture notes, exams, and videos from MIT. No registration required. Learn More about the OCW mission keyboard_arrow_left Previous MIT Learn: "a whol
 - **Detected text differences (for review only):**
 ```text
-- Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Graduate System Dynamics Self Study Instructor: Prof. Jay
-+ Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Undergraduate , Graduate System Dynamics Self Study Instructor: Prof. Jay
-- Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Graduate System Dynamics Self Study Instructor: Prof. Jay
-+ Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Undergraduate , Graduate System Dynamics Self Study Instructor: Prof. Jay
-- Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Graduate System Dynamics Self Study Instructor: Prof. Jay
-+ Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Undergraduate , Graduate System Dynamics Self Study Instructor: Prof. Jay
-- Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Graduate System Dynamics Self Study Instructor: Prof. Jay
-+ Featured Courses keyboard_arrow_left Previous Next keyboard_arrow_right 15.988 | Undergraduate , Graduate System Dynamics Self Study Instructor: Prof. Jay
-- creative freedom in as many as she can. “The mind is just such a fun thing. I want to empower others to
-+ creative freedom in as many as she can.
+Fingerprint changed, but no word-level difference was isolated.
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
