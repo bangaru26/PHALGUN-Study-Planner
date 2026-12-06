@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-05T10:55:36+00:00 (UTC)
+Last check: 2026-12-06T10:35:37+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 6 changed; 40 unchanged; 0 baseline; 14 unavailable.
+Summary: 3 changed; 43 unchanged; 0 baseline; 14 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -12,21 +12,7 @@ Summary: 6 changed; 40 unchanged; 0 baseline; 14 unavailable.
 | UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 | UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
-
-### Review required — Indian income tax
-- Previous page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
-- Mapped learning areas to review: income tax, TDS/TCS, tax compliance
-- Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
-- **Detected text differences (for review only):**
-```text
-- Stay ahead with real-time notifications and critical announcements 30 Nov 2026 News Circular CBDT has notified
-+ Stay ahead with real-time notifications and critical announcements 04 Dec 2026 News Circular CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table
-- the date of publication in the Official Gazette. Click here Read more 27 Nov 2026 News Circular CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Y
-+ the date of publication in the Official Gazette. Click here Read more 18 Nov 2026 SMS
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
 | UNCHANGED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 | UNCHANGED | IFRS accounting standards | IFRS Foundation | [Open source](https://www.ifrs.org/issued-standards/list-of-standards/) |
 | UNCHANGED | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
@@ -40,10 +26,10 @@ Summary: 6 changed; 40 unchanged; 0 baseline; 14 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.2 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 03, 2026 (17:47 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 03, 2026 (17:47 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 06, 2026 (07:21 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 06, 2026 (07:21 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -53,19 +39,7 @@ Summary: 6 changed; 40 unchanged; 0 baseline; 14 unavailable.
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | Income-tax Act, Rules and CBDT notifications | Income Tax Department / CBDT | [Open source](https://www.incometaxindia.gov.in/notifications) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
-
-### Review required — Indian accounting standards and implementation guidance
-- Previous page excerpt: ICAI - The Institute of Chartered Accountants of India 0 Welcome to ICAI-ASB's New Website! Discover a fresh look and enhanced features ACCOUNTING STANDARDS BOARD Home About Us About ASB Functions/Objectives/Terms of Reference Board Composition Annual Reports Certificate Course About Certificate Course on Ind AS List of Qualified Members Knowledge Dissemination Activities Refresher Courses Details of Past Seminar & Events Other E-Learning Initiatives Educational Videos Publications Accounting St
-- Mapped learning areas to review: Indian Accounting Standards, IFRS/Ind AS, financial reporting and audit
-- Current page excerpt: ICAI - The Institute of Chartered Accountants of India 0 Welcome to ICAI-ASB's New Website! Discover a fresh look and enhanced features ACCOUNTING STANDARDS BOARD Home About Us About ASB Functions/Objectives/Terms of Reference Board Composition Annual Reports Certificate Course About Certificate Course on Ind AS List of Qualified Members Knowledge Dissemination Activities Refresher Courses Details of Past Seminar & Events Other E-Learning Initiatives Educational Videos Publications Accounting St
-- **Detected text differences (for review only):**
-```text
-- of ICAI from 4 to 10 December 2026 Participate in the Online Weekly Accounting Quiz (November 27, 2026, to December 3, 2026) launched by the Accounting Standards Board. Exposure Draft of Amendments to Ind AS 28
-+ of ICAI from 4 to 10 December 2026 Exposure Draft of Amendments to Ind AS 28
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
 | UNCHANGED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
 | UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
@@ -92,21 +66,7 @@ Found
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
-
-### Review required — German learning curriculum
-- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- Mapped learning areas to review: German, pronunciation, listening, conversation
-- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- **Detected text differences (for review only):**
-```text
-- For teachers New every day: our latest content Ein Neuanfang als Schwimmlehrer in Berlin Nach seiner
-+ For teachers New every day: our latest content Wie Technologie unser Sexualleben verändert In vielen Ländern haben die Menschen weniger Sex als früher. Digitale Technologien spielen dabei vermutlich eine Rolle. B1 | 04.1
-- Besonders beliebt sind die Schönheitssalons. B2 | 25.11.2026 Zukunftsangst bei der Gen Z Die junge Generation geht auf die Straße. Denn sie findet kaum noch gute Jobs und kann politisch nur wenig mitbestimmen. B1 | 24.11
-+ Besonders beliebt sind die Schönheitssalons. B2 | 25.11.2026 Nicos Weg now available in Kiswahili! The new
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
@@ -123,16 +83,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.468 Übersetzungen – 2.805 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 00:07 ling. archaism veraltetes Wort {n} Ser 12-03 to
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:41 law preventive detention Maßnahmenvollzug {m} [österr.] git jpx 11:40 holiday in Türkiye Türkeiurlaub {m} Ger jpx 11:39 to be doing one's nut [coll.] [idiom] to
-- verifiziert Zeit Englisch Deutsch Geprüft von 00:07 ling. archaism veraltetes Wort {n} Ser 12-03 to put sth. across [very rare] etw. [Akk.]
-+ ausgerastet sein [ugs.] [Redewendung] Hal jpx 11:05 ling. fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e. g. beans, peas,
-- ling. archaism veraltetes Wort {n} Ser 12-03 to put sth. across [very rare] etw. [Akk.] durchsetzen [erfolgreich
-+ fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e. g. beans, peas, etc.] etw.
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.530 Übersetzungen – 2.787 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.530 Übersetzungen – 2.787 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:41 law preventive detention Maßnahmenvollzug {m} [österr.] git jpx 11:40 holiday in Türkiye Türkeiurlaub {m} Ger jpx 11:39 to be doing one's nut [coll.] [idiom] to
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:22 zool. Reopened! Turkish angora [cat] Türkisch Angora {f} [Katze] Mar 11:18 zool. Reopened! Turkish van [cat] Türkisch Van {f} [Katze] Mar 11:18 zool. Turkish Va
+- jpx 11:39 to be doing one's nut [coll.] [idiom] total ausgerastet sein [ugs.] [Redewendung] Hal jpx 11:05 ling. fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e.
++ {f} Mar 11:16 zool. Reopened! swimming cat [coll.] Schwimmkatze {f} [Türkisch Van] Mar Voice: to burn by
+- jpx 11:05 ling. fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e. g. beans, peas, etc.] etw. [Akk.] enthülsen [Bohnen, Erbsen etc.] BHM bom Hal Voice: to burn by Sasha Internationaler Tag ...
++ 11:16 zool. Reopened! swimming cat [coll.] Schwimmkatze {f} [Türkisch Van] Mar Voice: to burn by Sasha um etw. einen
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
