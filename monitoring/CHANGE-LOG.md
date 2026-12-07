@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-06T10:35:37+00:00 (UTC)
+Last check: 2026-12-07T11:47:11+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 3 changed; 43 unchanged; 0 baseline; 14 unavailable.
+Summary: 4 changed; 43 unchanged; 0 baseline; 13 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -26,10 +26,10 @@ Summary: 3 changed; 43 unchanged; 0 baseline; 14 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.2 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 06, 2026 (07:21 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 05, 2026 (07:18 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 06, 2026 (07:21 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 06, 2026 (07:21 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 07, 2026 (09:42 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 06, 2026 (07:21 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 07, 2026 (09:42 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -47,10 +47,27 @@ Summary: 3 changed; 43 unchanged; 0 baseline; 14 unavailable.
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
-  - Fetch issue: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
-The last 30x error message was:
-Found
+| CHANGED — REVIEW REQUIRED | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
+
+### Review required — ACCA qualification syllabus and policy
+- Previous page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
+- Mapped learning areas to review: ACCA, Applied Knowledge, Applied Skills, Strategic Professional
+- Current page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
+- **Detected text differences (for review only):**
+```text
+- Membership and Fellowship Career Navigator ACCA accountancy qualifications null null Getting started with ACCA Accounting school leaver programmes
++ Membership and Fellowship Career Navigator ACCA accountancy qualifications Getting started with ACCA Accounting school leaver programmes
+- accountancy Working and studying internationally Fees and charges ACCA Learning Sustainability and ESG training courses Data
++ accountancy Working and studying internationally Fees and charges ATI to ACCA ACCA Learning Sustainability and ESG training courses Data
+- New to membership? Membership benefits Professional qualification recognition Member networks AB magazine Sectors and industries Public
++ New to membership? Membership benefits Professional qualification recognition Disability resources Member networks AB magazine Sectors and industries Public
+- standards Auditing and reporting standards Factsheets and guidelines Advocacy and mentoring Become an advocate Become a
++ standards Auditing and reporting standards Factsheets and guidelines Monitoring and statutory regulation Advocacy and mentoring Become an advocate Become a
+- Career support services Unlock career success webinar series Students The future ACCA Qualification Getting started with
++ Career support services Unlock career success webinar series Your membership Students The future ACCA Qualification Getting started with
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | CIMA/CGMA qualification syllabus and policy | AICPA & CIMA | [Open source](https://www.aicpa-cima.com/resources/landing/cgma-professional-qualification) |
 | UNCHANGED | Jira product documentation and release changes | Atlassian | [Open source](https://support.atlassian.com/jira-software-cloud/) |
 | UNCHANGED | Scrum framework | Scrum Guides | [Open source](https://scrumguides.org/) |
@@ -83,16 +100,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.530 Übersetzungen – 2.787 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.503 Übersetzungen – 2.796 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.530 Übersetzungen – 2.787 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:41 law preventive detention Maßnahmenvollzug {m} [österr.] git jpx 11:40 holiday in Türkiye Türkeiurlaub {m} Ger jpx 11:39 to be doing one's nut [coll.] [idiom] to
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:22 zool. Reopened! Turkish angora [cat] Türkisch Angora {f} [Katze] Mar 11:18 zool. Reopened! Turkish van [cat] Türkisch Van {f} [Katze] Mar 11:18 zool. Turkish Va
-- jpx 11:39 to be doing one's nut [coll.] [idiom] total ausgerastet sein [ugs.] [Redewendung] Hal jpx 11:05 ling. fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e.
-+ {f} Mar 11:16 zool. Reopened! swimming cat [coll.] Schwimmkatze {f} [Türkisch Van] Mar Voice: to burn by
-- jpx 11:05 ling. fluency of speaking Sprachgewandtheit {f} Hal 11:03 to shuck sth. [Am.] [e. g. beans, peas, etc.] etw. [Akk.] enthülsen [Bohnen, Erbsen etc.] BHM bom Hal Voice: to burn by Sasha Internationaler Tag ...
-+ 11:16 zool. Reopened! swimming cat [coll.] Schwimmkatze {f} [Türkisch Van] Mar Voice: to burn by Sasha um etw. einen
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.530 Übersetzungen – 2.787 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.550 Übersetzungen – 2.786 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.530 Übersetzungen – 2.787 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.550 Übersetzungen – 2.786 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 11:22 zool. Reopened! Turkish angora [cat] Türkisch Angora {f} [Katze] Mar 11:18 zool. Reopened! Turkish van [cat] Türkisch Van {f} [Katze] Mar 11:18 zool. Turkish Va
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 12:36 cloth. cow costume Kuhkostüm {n} eve cap 12:28 bot. to excorticate sth. etw. [Akk.] schälen [enthülsen, entrinden] BHM Dra 12:18 engin. to replace sth. with a n
+- by Sasha um etw. einen weiten... by Halmafelix 1.570.749 more » Alle Wörterbücher | Weitere Einträge »
++ by Sasha um etw. einen weiten... by Halmafelix 1.570.822 more » Alle Wörterbücher | Weitere Einträge »
+- in English Top Contributors Weekly All-Time Lang. 1 7510 polarjud GreatFallsStatistics... 2 5200 Halmafelix 3 3225 gitterkugel
++ in English Top Contributors Weekly All-Time Lang. 1 7585 polarjud GreatFallsStatistics... 2 4909 Halmafelix 3 3455 gitterkugel
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
