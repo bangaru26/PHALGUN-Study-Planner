@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-09T15:06:01+00:00 (UTC)
+Last check: 2026-12-10T16:59:02+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
+Summary: 4 changed; 41 unchanged; 0 baseline; 15 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -12,7 +12,27 @@ Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
 | UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 | UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+| CHANGED — REVIEW REQUIRED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+
+### Review required — Indian income tax
+- Previous page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
+- Mapped learning areas to review: income tax, TDS/TCS, tax compliance
+- Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
+- **Detected text differences (for review only):**
+```text
+- Taxpayers Disclosure Scheme” is now available for online filing. 2. Due dates for filing of Income Tax
++ Taxpayers Disclosure Scheme” is now available for online filing 2. Due dates for filing of Income Tax
+- 07 Dec 2026 News Circular CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for
++ 07 Dec 2026 News Circular CBDT has notified revised Rule 75 and Forms No. 41 and 41A
+- Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of
++ News Circular CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and
+- status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27
++ information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of
+- relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlier assessment years, vide Notification No. 162/2026 dated 4 December 2026,
++ section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, vide Notification No. 161/2026 dated 4 December 2026,
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 | UNCHANGED | IFRS accounting standards | IFRS Foundation | [Open source](https://www.ifrs.org/issued-standards/list-of-standards/) |
 | UNCHANGED | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
@@ -21,21 +41,15 @@ Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
 | CHANGED — REVIEW REQUIRED | Python | Python Software Foundation | [Open source](https://docs.python.org/3/whatsnew/) |
 
 ### Review required — Python
-- Previous page excerpt: What’s New in Python — Python 3.15.2 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
+- Previous page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - Mapped learning areas to review: Python, automation, data processing
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- What’s New in Python — Python 3.15.2 documentation Theme Auto Light Dark Previous topic Python
-+ What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python
-- modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme
-+ modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme
-- for the current version. Changelog Python next Python 3.15.2 final Python 3.15.1 final Python 3.15.0 final
-+ for the current version. Changelog Python next Python 3.15.3 final Python 3.15.2 final Python 3.15.1 final Python 3.15.0 final
-- modules | next | previous | Python » 3.15.2 documentation » What’s New in Python | Theme
-+ modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme
-- non-profit corporation. Please donate. Last updated on Dec 08, 2026 (07:28 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 09, 2026 (11:38 UTC). Found a bug ? Created
+- non-profit corporation. Please donate. Last updated on Dec 09, 2026 (11:38 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 09, 2026 (11:38 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -45,7 +59,8 @@ Summary: 5 changed; 42 unchanged; 0 baseline; 13 unavailable.
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | Income-tax Act, Rules and CBDT notifications | Income Tax Department / CBDT | [Open source](https://www.incometaxindia.gov.in/notifications) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNCHANGED | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
+| UNAVAILABLE | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
+  - Fetch issue: URLError: <urlopen error timed out>
 | UNCHANGED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
 | UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
@@ -70,50 +85,17 @@ Found
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | Microsoft Power Automate documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/power-automate/) |
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
-| CHANGED — REVIEW REQUIRED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
-
-### Review required — Python release and security updates
-- Previous page excerpt: Download Python | Python.org Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets. Skip to content ▼ Close Python PSF Docs PyPI Jobs Community ▲ The Python Network Donate ≡ Menu Search This Site GO A A Smaller Larger Reset Socialize LinkedIn Mastodon Chat on IRC Twitter About Applications Quotes Getting Started Help Downloads All releases Source code Windows macOS Android iOS Other Pla
-- Mapped learning areas to review: Python, automation, data processing
-- Current page excerpt: Download Python | Python.org Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets. Skip to content ▼ Close Python PSF Docs PyPI Jobs Community ▲ The Python Network Donate ≡ Menu Search This Site GO A A Smaller Larger Reset Socialize LinkedIn Mastodon Chat on IRC Twitter About Applications Quotes Getting Started Help Downloads All releases Source code Windows macOS Android iOS Other Pla
-- **Detected text differences (for review only):**
-```text
-- Android Download the latest source release Download Python 3.15.2 Download the latest version for Windows Download Python
-+ Android Download the latest source release Download Python 3.15.3 Download the latest version for Windows Download Python
-- manager Or get the standalone installer for Python 3.15.2 Download the latest version for iOS Download the
-+ manager Or get the standalone installer for Python 3.15.3 Download the latest version for iOS Download the
-- Download the latest version for macOS Download Python 3.15.2 Download the latest version of Python Download Python
-+ Download the latest version for macOS Download Python 3.15.3 Download the latest version of Python Download Python
-- Download the latest version of Python Download Python 3.15.2 Looking for Python with a different OS? Python
-+ Download the latest version of Python Download Python 3.15.3 Looking for Python with a different OS? Python
-- Release version Release date Click for more Python 3.15.2 Oct. 25, 2026 Download Release notes Python
-+ Release version Release date Click for more Python 3.15.3 Dec. 8, 2026 Download Release notes Python 3.15.2 Oct. 25, 2026 Download Release notes Python
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
-
-### Review required — German learning curriculum
-- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- Mapped learning areas to review: German, pronunciation, listening, conversation
-- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- **Detected text differences (for review only):**
-```text
-- For teachers New every day: our latest content Kampf um die Wahrheit Der Populismus wird stärker,
-+ For teachers New every day: our latest content Wer macht den besten Käsekuchen? Für viele gibt es nichts Besseres als ein Stück Käsekuchen. Doch es gibt verschiedene Möglichkeiten, ihn zu backen. B2 | 09.12.2026 Kampf um
-- bedeutet das für die Erde? B1 | 01.12.2026 Auf dem Bock Der Job eines Lkw-Fahrers stimmt heutzutage nicht mehr mit dem Klischee von Abenteuer und Freiheit überein. C1 | 01.12.2026 Nicos Weg now available in Kiswahili! Th
-+ bedeutet das für die Erde? B1 | 01.12.2026 Nicos Weg now available in Kiswahili! The new
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNCHANGED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+  - Fetch issue: HTTPError: HTTP Error 418: 
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -122,16 +104,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.578 Übersetzungen – 2.756 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.609 Übersetzungen – 2.762 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.578 Übersetzungen – 2.756 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.609 Übersetzungen – 2.762 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 13:58 med. inflammatory values Entzündungswerte {pl} pol git 13:47 to go fifty-fifty [idiom] halbe-halbe machen [Redewendung] pol eve 11:24 electr. tech. pogo pin Pog
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29
-- halbe-halbe machen [Redewendung] pol eve 11:24 electr. tech. pogo pin Pogo-Pin {m} [Federkontakt / Federkontaktstift] Dra git 11:22 armour hist. haute-piece [also: haute
-+ Zeit Englisch Deutsch Geprüft von 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock Felgenschloss
-- pin Pogo-Pin {m} [Federkontakt / Federkontaktstift] Dra git 11:22 armour hist. haute-piece [also: haute piece] [plate on shoulder-armor to protect neck] Haute-Piece {n} [auch: Haute-Pièce] pol git 11:15 cross draft
-+ automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock Felgenschloss {n} Dra git 14:28 anthropolatry Anthropolatrie {f} ely
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.609 Übersetzungen – 2.762 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.641 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.609 Übersetzungen – 2.762 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.641 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:55 Internet owner identifier [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46
+- von 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock Felgenschloss
++ [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46 proverb An old fox understands a trap. [rare] Alte Füchse gehen schwer in die Falle. Hal bom 14:40 law judgment in 
+- 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock Felgenschloss {n} Dra git 14:28 anthropolatry Anthropolatrie {f} ely git 14:28 plutolatry Plutolatrie {f} ely git 14:27 phytolatry P
++ freisetzen nit pol 13:16 inseverable {adj} untrennbar Dra pol Voice: Düsseldorf Airport by fallboygo Herrnhut by Halmafelix
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
