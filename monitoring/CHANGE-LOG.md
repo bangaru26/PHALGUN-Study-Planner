@@ -1,38 +1,32 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-10T16:59:02+00:00 (UTC)
+Last check: 2026-12-11T18:23:57+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 4 changed; 41 unchanged; 0 baseline; 15 unavailable.
+Summary: 7 changed; 43 unchanged; 0 baseline; 10 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
 | UNCHANGED | Indian GST | Government of India | [Open source](https://www.gst.gov.in/) |
-| UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
-| UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
-  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+| CHANGED — REVIEW REQUIRED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 
-### Review required — Indian income tax
-- Previous page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
-- Mapped learning areas to review: income tax, TDS/TCS, tax compliance
-- Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
+### Review required — GST law and notifications
+- Previous page excerpt: CBIC, Government of India :: Home Attention This Tab “ACES Archives” displays web content as was available in the erstwhile www.aces.gov.in and for information only. For all transactions under Central Excise and Service Tax use the Tab “ACES (CE&ST) Login” OK Attention You are being redirected to an external website. It will open in a new tab. Do you want to continue? Cancel Continue May I help you? From August 1st 2025 onwards, CBIC Mitra Helpdesk number will be 1800 425 0232 For any queries an
+- Mapped learning areas to review: GST law, notifications and circulars, indirect-tax compliance
+- Current page excerpt: CBIC, Government of India :: Home Attention This Tab “ACES Archives” displays web content as was available in the erstwhile www.aces.gov.in and for information only. For all transactions under Central Excise and Service Tax use the Tab “ACES (CE&ST) Login” OK Attention You are being redirected to an external website. It will open in a new tab. Do you want to continue? Cancel Continue May I help you? From August 1st 2025 onwards, CBIC Mitra Helpdesk number will be 1800 425 0232 For any queries an
 - **Detected text differences (for review only):**
 ```text
-- Taxpayers Disclosure Scheme” is now available for online filing. 2. Due dates for filing of Income Tax
-+ Taxpayers Disclosure Scheme” is now available for online filing 2. Due dates for filing of Income Tax
-- 07 Dec 2026 News Circular CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for
-+ 07 Dec 2026 News Circular CBDT has notified revised Rule 75 and Forms No. 41 and 41A
-- Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of
-+ News Circular CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and
-- status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27
-+ information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of
-- relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlier assessment years, vide Notification No. 162/2026 dated 4 December 2026,
-+ section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, vide Notification No. 161/2026 dated 4 December 2026,
+- Other Services + Know Your Jurisdiction View All “Important Notice | Central Excise/Service Tax/SBS/SVLDRS/HSNS Taxpayers: Please
++ Other Services + Know Your Jurisdiction View All "Directorate General of Systems, CBIC has planned a maintenance activity (ECL Payment integration/functionality), accordingly the Payment functionality of ACES-GST applica
+- Privacy Policy | Disclaimer Follow Us Last Updated: 18 November 2026 Disclaimer: Information is being made available at
++ Privacy Policy | Disclaimer Follow Us Last Updated: 10 December 2026 Disclaimer: Information is being made available at
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
+| UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
+  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
+| UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
 | UNCHANGED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 | UNCHANGED | IFRS accounting standards | IFRS Foundation | [Open source](https://www.ifrs.org/issued-standards/list-of-standards/) |
 | UNCHANGED | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
@@ -46,19 +40,19 @@ Summary: 4 changed; 41 unchanged; 0 baseline; 15 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 09, 2026 (11:38 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 09, 2026 (11:38 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created using Sphinx
+- Notable changes in 3.15.2 Notable changes in 3.15.3 What’s new in Python 3.14 Summary – Release
++ Notable changes in 3.15.2 Notable changes in 3.15.3 Notable changes in 3.15.4 What’s new in Python 3.14 Summary – Release
+- non-profit corporation. Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
 | UNCHANGED | SQL / database practice | Microsoft Learn | [Open source](https://learn.microsoft.com/sql/) |
 | UNCHANGED | SAP S/4HANA and SAP FICO | SAP Help Portal | [Open source](https://help.sap.com/) |
-| UNAVAILABLE | US financial reporting and filings | US SEC | [Open source](https://www.sec.gov/edgar/search/) |
-  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNAVAILABLE | Income-tax Act, Rules and CBDT notifications | Income Tax Department / CBDT | [Open source](https://www.incometaxindia.gov.in/notifications) |
-  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
+| UNCHANGED | US financial reporting and filings | US SEC | [Open source](https://www.sec.gov/edgar/search/) |
+| UNCHANGED | Income-tax Act, Rules and CBDT notifications | Income Tax Department / CBDT | [Open source](https://www.incometaxindia.gov.in/notifications) |
 | UNAVAILABLE | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
   - Fetch issue: URLError: <urlopen error timed out>
 | UNCHANGED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
@@ -79,19 +73,63 @@ Found
 | UNCHANGED | BlackLine product documentation and release updates | BlackLine | [Open source](https://www.blackline.com/) |
 | UNCHANGED | RPA and UiPath documentation | UiPath | [Open source](https://docs.uipath.com/) |
 | UNCHANGED | VBA and Office automation documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/office/vba/api/overview/) |
-| UNAVAILABLE | Tableau product documentation and release notes | Salesforce Tableau | [Open source](https://www.tableau.com/support/releases) |
-  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
+| CHANGED — REVIEW REQUIRED | Tableau product documentation and release notes | Salesforce Tableau | [Open source](https://www.tableau.com/support/releases) |
+
+### Review required — Tableau product documentation and release notes
+- Previous page excerpt: Tableau Desktop Skip to main content Menu Products Toggle sub-navigation for Products Overview Tableau Next Toggle sub-navigation for Tableau Next Tableau Semantics Tableau Cloud Tableau Server Tableau Knowledge Tableau Studio Tableau Desktop Latest Release Customers Toggle sub-navigation for Customers Customer Stories Community Stories Solutions Toggle sub-navigation for Solutions By Industry Toggle sub-navigation for By Industry Financial Services Healthcare and Life Sciences Public Sector Ret
+- Mapped learning areas to review: Tableau, visual analytics, dashboard publishing
+- Current page excerpt: Tableau Desktop Skip to main content Menu Products Toggle sub-navigation for Products Overview Tableau Next Toggle sub-navigation for Tableau Next Tableau Semantics Tableau Cloud Tableau Server Tableau Knowledge Tableau Studio Tableau Desktop Latest Release Customers Toggle sub-navigation for Customers Customer Stories Community Stories Solutions Toggle sub-navigation for Solutions By Industry Toggle sub-navigation for By Industry Financial Services Healthcare and Life Sciences Public Sector Ret
+- **Detected text differences (for review only):**
+```text
+- Released Dec 17, 2025 2025.3 Released Dec 2, 2025 2025.2 Downloads Limited support as of November 30, 2025 2025.2.5 Released Dec 3, 2025 2025.2.4 Released Oct 22, 2025 2025.2.3 Released Sep 25, 2025 2025.2.2 Released Aug
++ Released Dec 17, 2025 2025.3 Released Dec 2, 2025 2025.1 Downloads 2025.1.23 Released Nov 24, 2026
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNAVAILABLE | Project management standards and resources | Project Management Institute | [Open source](https://www.pmi.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | Microsoft Power Automate documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/power-automate/) |
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+
+### Review required — German learning curriculum
+- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- Mapped learning areas to review: German, pronunciation, listening, conversation
+- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- **Detected text differences (for review only):**
+```text
+- For teachers New every day: our latest content Wer macht den besten Käsekuchen? Für viele gibt
++ For teachers New every day: our latest content Erste rechtsextreme Landesregierung seit 1945 Die „Alternative für Deutschland“ hat die Wahl in Sachsen-Anhalt gewonnen. Jetzt regiert ihr erster Ministerpräsident. B1 | 11.
+- in Deutschland einen Neuanfang wagte. B2 | 02.12.2026 Projekt „Starmind“: Wem gehört der Himmel? Eine Million Satelliten zusätzlich im Weltraum – das sieht das US-Projekt „Starmind“ vor. Was bedeutet das für die Erde? B1
++ in Deutschland einen Neuanfang wagte. B2 | 02.12.2026 Nicos Weg now available in Kiswahili! The new
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNAVAILABLE | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
-  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
+| CHANGED — REVIEW REQUIRED | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
+
+### Review required — French video-based learning
+- Previous page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
+- Mapped learning areas to review: French, listening, vocabulary, conversation
+- Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
+- **Detected text differences (for review only):**
+```text
+- B2 avancé OK Collection Première classe Série d'exercices Jeux de la Francophonie : trois artistes gagnants Série d'exercices Nous nous informons en français Collection
++ B2 avancé OK Collection Première classe Série d'exercices Vocabulaire : les meubles et les couleurs Série d'exercices Grammaire : le présent de l'indicatif
+- la Francophonie : trois artistes gagnants Série d'exercices Nous nous informons en français Collection Objectif Diplomatie Le site gratuit pour améliorer
++ : les meubles et les couleurs Série d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit
+- Série d'exercices Nous nous informons en français Collection Objectif Diplomatie Le site gratuit pour améliorer facilement sa compréhension
++ d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit pour améliorer facilement sa compréhension
+- français, du niveau débutant au niveau avancé. Recommandé Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. Emblèmes Belgique Le coq hardi, le c
++ français, du niveau débutant au niveau avancé. Recommandé Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur
+- N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponible
++ N'achetez plus vos classiques, lisez-les sur tablette ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français une langue vivante et en constante évolution. La dictée d'Archibald (Mots d'a
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
 | UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
@@ -104,16 +142,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.609 Übersetzungen – 2.762 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.641 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.609 Übersetzungen – 2.762 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.641 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:55 Internet owner identifier [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46
-- von 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock Felgenschloss
-+ [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46 proverb An old fox understands a trap. [rare] Alte Füchse gehen schwer in die Falle. Hal bom 14:40 law judgment in 
-- 14:29 automot. tech. rim lock Felgensicherung {f} Dra git 14:29 automot. tech. rim lock Felgenschloss {n} Dra git 14:28 anthropolatry Anthropolatrie {f} ely git 14:28 plutolatry Plutolatrie {f} ely git 14:27 phytolatry P
-+ freisetzen nit pol 13:16 inseverable {adj} untrennbar Dra pol Voice: Düsseldorf Airport by fallboygo Herrnhut by Halmafelix
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.641 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.667 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:55 Internet owner identifier [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth.
+- [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46 proverb An old fox understands
++ Deutsch Geprüft von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product,
+- 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46 proverb An old fox understands a trap. [rare] Alte Füchse gehen schwer in die Falle. Hal bom 14:40 law judgment in absentia Abwesenheitsurteil {n
++ von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product, film etc.] etw. [Akk.] einführen [lancieren; Produkt, Film etc.] pol ksg 19:09 to carry on (the) dialogue (with sb. ) den Dialog (mit
+- Füchse gehen schwer in die Falle. Hal bom 14:40 law judgment in absentia Abwesenheitsurteil {n} pol BHM 13:27 to set sb. at liberty jdn.
++ den Dialog (mit jdm. ) fortsetzen nit bom ksg 19:09 to carry on (the) dialogue (with sb. ) den Dialog (mit jdm. ) fortführen nit bom ksg 19:08 to respect sth. etw. [Akk.] beachten [respektieren] BHM bom ksg Voice: Düssel
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -136,7 +174,16 @@ Found
 - Current page excerpt: MIT OpenCourseWare | Free Online Course Materials menu Give Now About OCW Help & Faqs Contact Us GIVE NOW about ocw help & faqs contact us Discover courses, materials, & teaching resources Search Search Explore OR Explore Are you new to OCW? Get Started Looking for teaching materials? Educators Start Here Unlocking knowledge, Empowering Minds. Free lecture notes, exams, and videos from MIT. No registration required. Learn More about the OCW mission keyboard_arrow_left Previous Support from learn
 - **Detected text differences (for review only):**
 ```text
-Fingerprint changed, but no word-level difference was isolated.
+- Scholar Transportation New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 3.071 | Undergraduate Amorphous Materials Instructor: Prof. Juejun
++ Scholar Transportation New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 | Undergraduate Classics of Western Philosophy Topics: Humanities , Philosophy , Epistemology 3.071 | Undergraduate Amorphou
+- Donca Steriade Topics: Humanities , Linguistics , Phonology RES.6-DTSP Discrete-Time Signal Processing: Oppenheim and Schafer Instructors: Prof. Alan V. Oppenheim , Prof. Ronald Schafer Topics: Engineering , Computer Sci
++ Donca Steriade Topics: Humanities , Linguistics , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 |
+- Data Structures New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 3.071 | Undergraduate Amorphous Materials Instructor: Prof. Juejun
++ , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 | Undergraduate Classics of Western Philosophy Topics: Humanities , Philosophy , Epistemology 3.071 | Undergraduate Amorphous Materials
+- Donca Steriade Topics: Humanities , Linguistics , Phonology RES.6-DTSP Discrete-Time Signal Processing: Oppenheim and Schafer Instructors: Prof. Alan V. Oppenheim , Prof. Ronald Schafer Topics: Engineering , Computer Sci
++ Donca Steriade Topics: Humanities , Linguistics , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 |
+- Data Structures New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 3.071 | Undergraduate Amorphous Materials Instructor: Prof. Juejun
++ , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 | Undergraduate Classics of Western Philosophy Topics: Humanities , Philosophy , Epistemology 3.071 | Undergraduate Amorphous Materials
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -146,8 +193,7 @@ Fingerprint changed, but no word-level difference was isolated.
 | UNCHANGED | Free finance and economics lessons | Khan Academy | [Open source](https://www.khanacademy.org/economics-finance-domain) |
 | UNCHANGED | Interactive SQL practice | SQLBolt | [Open source](https://sqlbolt.com/) |
 | UNCHANGED | Free hands-on data learning | Kaggle Learn | [Open source](https://www.kaggle.com/learn) |
-| UNAVAILABLE | Tableau official training resources | Tableau | [Open source](https://www.tableau.com/learn/training) |
-  - Fetch issue: HTTPError: HTTP Error 403: Forbidden
+| UNCHANGED | Tableau official training resources | Tableau | [Open source](https://www.tableau.com/learn/training) |
 | UNCHANGED | SAP official learning journeys | SAP Learning | [Open source](https://learning.sap.com/) |
 | UNCHANGED | CISM certification exam content outline | ISACA | [Open source](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) |
 
