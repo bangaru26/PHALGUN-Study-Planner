@@ -1,29 +1,15 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-11T18:23:57+00:00 (UTC)
+Last check: 2026-12-12T17:01:55+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 7 changed; 43 unchanged; 0 baseline; 10 unavailable.
+Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
 | UNCHANGED | Indian GST | Government of India | [Open source](https://www.gst.gov.in/) |
-| CHANGED — REVIEW REQUIRED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
-
-### Review required — GST law and notifications
-- Previous page excerpt: CBIC, Government of India :: Home Attention This Tab “ACES Archives” displays web content as was available in the erstwhile www.aces.gov.in and for information only. For all transactions under Central Excise and Service Tax use the Tab “ACES (CE&ST) Login” OK Attention You are being redirected to an external website. It will open in a new tab. Do you want to continue? Cancel Continue May I help you? From August 1st 2025 onwards, CBIC Mitra Helpdesk number will be 1800 425 0232 For any queries an
-- Mapped learning areas to review: GST law, notifications and circulars, indirect-tax compliance
-- Current page excerpt: CBIC, Government of India :: Home Attention This Tab “ACES Archives” displays web content as was available in the erstwhile www.aces.gov.in and for information only. For all transactions under Central Excise and Service Tax use the Tab “ACES (CE&ST) Login” OK Attention You are being redirected to an external website. It will open in a new tab. Do you want to continue? Cancel Continue May I help you? From August 1st 2025 onwards, CBIC Mitra Helpdesk number will be 1800 425 0232 For any queries an
-- **Detected text differences (for review only):**
-```text
-- Other Services + Know Your Jurisdiction View All “Important Notice | Central Excise/Service Tax/SBS/SVLDRS/HSNS Taxpayers: Please
-+ Other Services + Know Your Jurisdiction View All "Directorate General of Systems, CBIC has planned a maintenance activity (ECL Payment integration/functionality), accordingly the Payment functionality of ACES-GST applica
-- Privacy Policy | Disclaimer Follow Us Last Updated: 18 November 2026 Disclaimer: Information is being made available at
-+ Privacy Policy | Disclaimer Follow Us Last Updated: 10 December 2026 Disclaimer: Information is being made available at
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 | UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
@@ -40,12 +26,10 @@ Summary: 7 changed; 43 unchanged; 0 baseline; 10 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- Notable changes in 3.15.2 Notable changes in 3.15.3 What’s new in Python 3.14 Summary – Release
-+ Notable changes in 3.15.2 Notable changes in 3.15.3 Notable changes in 3.15.4 What’s new in Python 3.14 Summary – Release
-- non-profit corporation. Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 10, 2026 (14:28 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -62,10 +46,27 @@ Summary: 7 changed; 43 unchanged; 0 baseline; 10 unavailable.
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
-  - Fetch issue: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
-The last 30x error message was:
-Found
+| CHANGED — REVIEW REQUIRED | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
+
+### Review required — ACCA qualification syllabus and policy
+- Previous page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
+- Mapped learning areas to review: ACCA, Applied Knowledge, Applied Skills, Strategic Professional
+- Current page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
+- **Detected text differences (for review only):**
+```text
+- and roles Why ACCA? Student stories and guides Sign-up to our industry newsletter Our qualifications The
++ and roles Why ACCA? Student stories and guides Unboxed. Life beyond labels Sign-up to our industry newsletter Our qualifications The
+- accountancy Working and studying internationally Fees and charges ATI to ACCA ACCA Learning Sustainability and ESG training courses Data
++ accountancy Working and studying internationally Fees and charges ACCA Learning Sustainability and ESG training courses Data
+- New to membership? Membership benefits Professional qualification recognition Disability resources Member networks AB magazine Sectors and industries Public
++ New to membership? Membership benefits Professional qualification recognition Member networks AB magazine Sectors and industries Public
+- charges Regulation and standards Auditing and reporting standards Factsheets and guidelines Monitoring and statutory regulation Advocacy and
++ charges Regulation and standards Auditing and reporting standards Regulatory factsheets and guidelines Advocacy and mentoring Become an advocate
+- standards Auditing and reporting standards Factsheets and guidelines Monitoring and statutory regulation Advocacy and mentoring Become an advocate Become a
++ Auditing and reporting standards Regulatory factsheets and guidelines Advocacy and mentoring Become an advocate Become a
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | CIMA/CGMA qualification syllabus and policy | AICPA & CIMA | [Open source](https://www.aicpa-cima.com/resources/landing/cgma-professional-qualification) |
 | UNCHANGED | Jira product documentation and release changes | Atlassian | [Open source](https://support.atlassian.com/jira-software-cloud/) |
 | UNCHANGED | Scrum framework | Scrum Guides | [Open source](https://scrumguides.org/) |
@@ -73,40 +74,14 @@ Found
 | UNCHANGED | BlackLine product documentation and release updates | BlackLine | [Open source](https://www.blackline.com/) |
 | UNCHANGED | RPA and UiPath documentation | UiPath | [Open source](https://docs.uipath.com/) |
 | UNCHANGED | VBA and Office automation documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/office/vba/api/overview/) |
-| CHANGED — REVIEW REQUIRED | Tableau product documentation and release notes | Salesforce Tableau | [Open source](https://www.tableau.com/support/releases) |
-
-### Review required — Tableau product documentation and release notes
-- Previous page excerpt: Tableau Desktop Skip to main content Menu Products Toggle sub-navigation for Products Overview Tableau Next Toggle sub-navigation for Tableau Next Tableau Semantics Tableau Cloud Tableau Server Tableau Knowledge Tableau Studio Tableau Desktop Latest Release Customers Toggle sub-navigation for Customers Customer Stories Community Stories Solutions Toggle sub-navigation for Solutions By Industry Toggle sub-navigation for By Industry Financial Services Healthcare and Life Sciences Public Sector Ret
-- Mapped learning areas to review: Tableau, visual analytics, dashboard publishing
-- Current page excerpt: Tableau Desktop Skip to main content Menu Products Toggle sub-navigation for Products Overview Tableau Next Toggle sub-navigation for Tableau Next Tableau Semantics Tableau Cloud Tableau Server Tableau Knowledge Tableau Studio Tableau Desktop Latest Release Customers Toggle sub-navigation for Customers Customer Stories Community Stories Solutions Toggle sub-navigation for Solutions By Industry Toggle sub-navigation for By Industry Financial Services Healthcare and Life Sciences Public Sector Ret
-- **Detected text differences (for review only):**
-```text
-- Released Dec 17, 2025 2025.3 Released Dec 2, 2025 2025.2 Downloads Limited support as of November 30, 2025 2025.2.5 Released Dec 3, 2025 2025.2.4 Released Oct 22, 2025 2025.2.3 Released Sep 25, 2025 2025.2.2 Released Aug
-+ Released Dec 17, 2025 2025.3 Released Dec 2, 2025 2025.1 Downloads 2025.1.23 Released Nov 24, 2026
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | Tableau product documentation and release notes | Salesforce Tableau | [Open source](https://www.tableau.com/support/releases) |
 | UNAVAILABLE | Project management standards and resources | Project Management Institute | [Open source](https://www.pmi.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | Microsoft Power Automate documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/power-automate/) |
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
-
-### Review required — German learning curriculum
-- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- Mapped learning areas to review: German, pronunciation, listening, conversation
-- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- **Detected text differences (for review only):**
-```text
-- For teachers New every day: our latest content Wer macht den besten Käsekuchen? Für viele gibt
-+ For teachers New every day: our latest content Erste rechtsextreme Landesregierung seit 1945 Die „Alternative für Deutschland“ hat die Wahl in Sachsen-Anhalt gewonnen. Jetzt regiert ihr erster Ministerpräsident. B1 | 11.
-- in Deutschland einen Neuanfang wagte. B2 | 02.12.2026 Projekt „Starmind“: Wem gehört der Himmel? Eine Million Satelliten zusätzlich im Weltraum – das sieht das US-Projekt „Starmind“ vor. Was bedeutet das für die Erde? B1
-+ in Deutschland einen Neuanfang wagte. B2 | 02.12.2026 Nicos Weg now available in Kiswahili! The new
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | CHANGED — REVIEW REQUIRED | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
@@ -117,16 +92,16 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- B2 avancé OK Collection Première classe Série d'exercices Jeux de la Francophonie : trois artistes gagnants Série d'exercices Nous nous informons en français Collection
-+ B2 avancé OK Collection Première classe Série d'exercices Vocabulaire : les meubles et les couleurs Série d'exercices Grammaire : le présent de l'indicatif
-- la Francophonie : trois artistes gagnants Série d'exercices Nous nous informons en français Collection Objectif Diplomatie Le site gratuit pour améliorer
-+ : les meubles et les couleurs Série d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit
-- Série d'exercices Nous nous informons en français Collection Objectif Diplomatie Le site gratuit pour améliorer facilement sa compréhension
-+ d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit pour améliorer facilement sa compréhension
-- français, du niveau débutant au niveau avancé. Recommandé Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. Emblèmes Belgique Le coq hardi, le c
-+ français, du niveau débutant au niveau avancé. Recommandé Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur
-- N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponible
-+ N'achetez plus vos classiques, lisez-les sur tablette ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français une langue vivante et en constante évolution. La dictée d'Archibald (Mots d'a
+- français, du niveau débutant au niveau avancé. Recommandé Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du franç
++ français, du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez
+- une langue vivante et en constante évolution. La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Quèsaco Sur un ton décalé, drôle et moderne,
++ débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Quèsaco Sur un ton décalé, drôle et moderne,
+- questions que l'on se pose devant une peinture. Serious game Jouez à « Datak » et
++ questions que l'on se pose devant une peinture. DDF, le Dictionnaire des francophones Participez au Dictionnaire des francophones ! Gratuit, il est à l’image d’une langue mondialement partagée : vivante et libre. Bibli
+- » et devenez un pro du big data ! Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connect
++ » et devenez un pro du big data ! Les expressions d'Archibald Faire le cacou, motamoter
+- veut dire ? Archibald vous dit tout ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'application APPRENDRE EV@LANG, conçue par l’AUF et France Éd
++ veut dire ? Archibald vous dit tout ! TV5MONDE+ Regardez des films, des séries et des
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -142,16 +117,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.641 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.667 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:55 Internet owner identifier [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth.
-- [for public texts] [OENORM EN 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46 proverb An old fox understands
-+ Deutsch Geprüft von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product,
-- 29070] Inhaberkennung {f} [für öffentlich zugängliche Texte] ely coc 16:46 proverb An old fox understands a trap. [rare] Alte Füchse gehen schwer in die Falle. Hal bom 14:40 law judgment in absentia Abwesenheitsurteil {n
-+ von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product, film etc.] etw. [Akk.] einführen [lancieren; Produkt, Film etc.] pol ksg 19:09 to carry on (the) dialogue (with sb. ) den Dialog (mit
-- Füchse gehen schwer in die Falle. Hal bom 14:40 law judgment in absentia Abwesenheitsurteil {n} pol BHM 13:27 to set sb. at liberty jdn.
-+ den Dialog (mit jdm. ) fortsetzen nit bom ksg 19:09 to carry on (the) dialogue (with sb. ) den Dialog (mit jdm. ) fortführen nit bom ksg 19:08 to respect sth. etw. [Akk.] beachten [respektieren] BHM bom ksg Voice: Düssel
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.667 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.667 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product, film etc.] etw.
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar
+- ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product, film etc.] etw. [Akk.] einführen [lancieren; Produkt, Film etc.] pol ksg 19:09 to carry on (the) dialogue (with sb. ) den Dialog (mit jdm. ) fortsetz
++ Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar 12:21 to
+- bom ksg 19:08 to respect sth. etw. [Akk.] beachten [respektieren] BHM bom ksg Voice: Düsseldorf Airport by fallboygo
++ med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar 12:21 to show sth. round / around etw. [Akk.] herumzeigen BHM Ger 12:21 to show sb. in jdn.
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -174,16 +149,7 @@ Found
 - Current page excerpt: MIT OpenCourseWare | Free Online Course Materials menu Give Now About OCW Help & Faqs Contact Us GIVE NOW about ocw help & faqs contact us Discover courses, materials, & teaching resources Search Search Explore OR Explore Are you new to OCW? Get Started Looking for teaching materials? Educators Start Here Unlocking knowledge, Empowering Minds. Free lecture notes, exams, and videos from MIT. No registration required. Learn More about the OCW mission keyboard_arrow_left Previous Support from learn
 - **Detected text differences (for review only):**
 ```text
-- Scholar Transportation New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 3.071 | Undergraduate Amorphous Materials Instructor: Prof. Juejun
-+ Scholar Transportation New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 | Undergraduate Classics of Western Philosophy Topics: Humanities , Philosophy , Epistemology 3.071 | Undergraduate Amorphou
-- Donca Steriade Topics: Humanities , Linguistics , Phonology RES.6-DTSP Discrete-Time Signal Processing: Oppenheim and Schafer Instructors: Prof. Alan V. Oppenheim , Prof. Ronald Schafer Topics: Engineering , Computer Sci
-+ Donca Steriade Topics: Humanities , Linguistics , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 |
-- Data Structures New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 3.071 | Undergraduate Amorphous Materials Instructor: Prof. Juejun
-+ , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 | Undergraduate Classics of Western Philosophy Topics: Humanities , Philosophy , Epistemology 3.071 | Undergraduate Amorphous Materials
-- Donca Steriade Topics: Humanities , Linguistics , Phonology RES.6-DTSP Discrete-Time Signal Processing: Oppenheim and Schafer Instructors: Prof. Alan V. Oppenheim , Prof. Ronald Schafer Topics: Engineering , Computer Sci
-+ Donca Steriade Topics: Humanities , Linguistics , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 |
-- Data Structures New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 3.071 | Undergraduate Amorphous Materials Instructor: Prof. Juejun
-+ , Phonology New Courses keyboard_arrow_left Previous Next keyboard_arrow_right 24.01 | Undergraduate Classics of Western Philosophy Topics: Humanities , Philosophy , Epistemology 3.071 | Undergraduate Amorphous Materials
+Fingerprint changed, but no word-level difference was isolated.
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
