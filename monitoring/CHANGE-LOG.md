@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-12T17:01:55+00:00 (UTC)
+Last check: 2026-12-13T16:13:54+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
+Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -26,10 +26,10 @@ Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 11, 2026 (16:22 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 13, 2026 (16:08 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 13, 2026 (16:08 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -46,27 +46,10 @@ Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
-
-### Review required — ACCA qualification syllabus and policy
-- Previous page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
-- Mapped learning areas to review: ACCA, Applied Knowledge, Applied Skills, Strategic Professional
-- Current page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
-- **Detected text differences (for review only):**
-```text
-- and roles Why ACCA? Student stories and guides Sign-up to our industry newsletter Our qualifications The
-+ and roles Why ACCA? Student stories and guides Unboxed. Life beyond labels Sign-up to our industry newsletter Our qualifications The
-- accountancy Working and studying internationally Fees and charges ATI to ACCA ACCA Learning Sustainability and ESG training courses Data
-+ accountancy Working and studying internationally Fees and charges ACCA Learning Sustainability and ESG training courses Data
-- New to membership? Membership benefits Professional qualification recognition Disability resources Member networks AB magazine Sectors and industries Public
-+ New to membership? Membership benefits Professional qualification recognition Member networks AB magazine Sectors and industries Public
-- charges Regulation and standards Auditing and reporting standards Factsheets and guidelines Monitoring and statutory regulation Advocacy and
-+ charges Regulation and standards Auditing and reporting standards Regulatory factsheets and guidelines Advocacy and mentoring Become an advocate
-- standards Auditing and reporting standards Factsheets and guidelines Monitoring and statutory regulation Advocacy and mentoring Become an advocate Become a
-+ Auditing and reporting standards Regulatory factsheets and guidelines Advocacy and mentoring Become an advocate Become a
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
+  - Fetch issue: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Found
 | UNCHANGED | CIMA/CGMA qualification syllabus and policy | AICPA & CIMA | [Open source](https://www.aicpa-cima.com/resources/landing/cgma-professional-qualification) |
 | UNCHANGED | Jira product documentation and release changes | Atlassian | [Open source](https://support.atlassian.com/jira-software-cloud/) |
 | UNCHANGED | Scrum framework | Scrum Guides | [Open source](https://scrumguides.org/) |
@@ -92,16 +75,16 @@ Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du franç
-+ français, du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez
-- une langue vivante et en constante évolution. La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Quèsaco Sur un ton décalé, drôle et moderne,
-+ débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Quèsaco Sur un ton décalé, drôle et moderne,
-- questions que l'on se pose devant une peinture. Serious game Jouez à « Datak » et
-+ questions que l'on se pose devant une peinture. DDF, le Dictionnaire des francophones Participez au Dictionnaire des francophones ! Gratuit, il est à l’image d’une langue mondialement partagée : vivante et libre. Bibli
-- » et devenez un pro du big data ! Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connect
-+ » et devenez un pro du big data ! Les expressions d'Archibald Faire le cacou, motamoter
-- veut dire ? Archibald vous dit tout ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'application APPRENDRE EV@LANG, conçue par l’AUF et France Éd
-+ veut dire ? Archibald vous dit tout ! TV5MONDE+ Regardez des films, des séries et des
+- du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Quèsaco
++ du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numérique
+- coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. DDF, le Dictionnai
++ bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur
+- N'achetez plus vos classiques, lisez-les sur tablette ! La famille tout écran Une famille connectée et
++ N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponible 
+- plus vos classiques, lisez-les sur tablette ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle
++ partout dans le monde ! Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Les expressions d'Archibald Faire le
+- famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'applicatio
++ Liberté, égalité fraternité... Découvrez les emblèmes de la République française Les expressions d'Archibald Faire le cacou,
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -117,16 +100,16 @@ Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.667 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.667 Übersetzungen – 2.785 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 19:09 plank ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product, film etc.] etw.
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar
-- ramp Bretterrampe {f} eve ely 19:09 market. to launch sth. [a product, film etc.] etw. [Akk.] einführen [lancieren; Produkt, Film etc.] pol ksg 19:09 to carry on (the) dialogue (with sb. ) den Dialog (mit jdm. ) fortsetz
-+ Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar 12:21 to
-- bom ksg 19:08 to respect sth. etw. [Akk.] beachten [respektieren] BHM bom ksg Voice: Düsseldorf Airport by fallboygo
-+ med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar 12:21 to show sth. round / around etw. [Akk.] herumzeigen BHM Ger 12:21 to show sb. in jdn.
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.703 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.703 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:12 cloth. constrictive {adv} eng [einengend] Wen Ger 17:08 to declare three days of national mourning eine
+- Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar 12:21 to show sth. round / around etw. [Akk.] herumzeigen BHM Ger 12:21 to show sb. in jdn.
++ constrictive {adv} eng [einengend] Wen Ger 17:08 to declare three days of national mourning eine dreitägige Staatstrauer anordnen BHM Ger 16:43 fish T (eyespot) kribensis [Pelvicachromis
+- round / around etw. [Akk.] herumzeigen BHM Ger 12:21 to show sb. in jdn. hereinführen BHM Ger
++ national mourning eine dreitägige Staatstrauer anordnen BHM Ger 16:43 fish T (eyespot) kribensis [Pelvicachromis subocellatus] Augenfleck-Prachtbarsch {m} Wen pol BHM 12:20 comm. econ. to sell at cost zum Selbstkostenpre
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
