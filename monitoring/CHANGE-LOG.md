@@ -1,6 +1,6 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-13T16:13:54+00:00 (UTC)
+Last check: 2026-12-14T17:42:37+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
@@ -26,10 +26,10 @@ Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 13, 2026 (16:08 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 12, 2026 (15:32 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 13, 2026 (16:08 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 13, 2026 (16:08 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 14, 2026 (17:31 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 13, 2026 (16:08 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 14, 2026 (17:31 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -75,16 +75,16 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Quèsaco
-+ du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numérique
-- coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. DDF, le Dictionnai
-+ bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur
-- N'achetez plus vos classiques, lisez-les sur tablette ! La famille tout écran Une famille connectée et
-+ N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponible 
-- plus vos classiques, lisez-les sur tablette ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle
-+ partout dans le monde ! Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Les expressions d'Archibald Faire le
-- famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'applicatio
-+ Liberté, égalité fraternité... Découvrez les emblèmes de la République française Les expressions d'Archibald Faire le cacou,
+- français, du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des
++ français, du niveau débutant au niveau avancé. Recommandé TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponibl
+- gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement 
++ gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle
+- séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponible partout dans le monde ! Emblèmes France La Marseillaise, le coq, Liberté, égalité fraterni
++ famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. Serious game Jou
+- veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak » et devenez un pro du big data ! DDF, le Dictionnaire des francophones Participez au Dictionnaire des francophones ! Gratuit, il est à l’image d’une la
++ veut dire ? Archibald vous dit tout ! Contes africains Cinq contes venus de Côte d'Ivoire,
+- Congo, du Sénégal, du Mali et du Cameroun. La dictée d'Archibald (Mots d'ailleurs) Archi simple et
++ Congo, du Sénégal, du Mali et du Cameroun. Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -100,16 +100,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.703 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.677 Übersetzungen – 2.775 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.703 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:12 cloth. constrictive {adv} eng [einengend] Wen Ger 17:08 to declare three days of national mourning eine
-- Deutsch Geprüft von 14:44 med. mil. weapons to lase sth. etw. [Akk.] lasern pol Mar 12:21 to show sth. round / around etw. [Akk.] herumzeigen BHM Ger 12:21 to show sb. in jdn.
-+ constrictive {adv} eng [einengend] Wen Ger 17:08 to declare three days of national mourning eine dreitägige Staatstrauer anordnen BHM Ger 16:43 fish T (eyespot) kribensis [Pelvicachromis
-- round / around etw. [Akk.] herumzeigen BHM Ger 12:21 to show sb. in jdn. hereinführen BHM Ger
-+ national mourning eine dreitägige Staatstrauer anordnen BHM Ger 16:43 fish T (eyespot) kribensis [Pelvicachromis subocellatus] Augenfleck-Prachtbarsch {m} Wen pol BHM 12:20 comm. econ. to sell at cost zum Selbstkostenpre
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.703 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.737 Übersetzungen – 2.783 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.703 Übersetzungen – 2.782 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.737 Übersetzungen – 2.783 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:12 cloth. constrictive {adv} eng [einengend] Wen Ger 17:08 to declare
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 17:44 filled with anticipation {adv} vorfreudig pol ely 17:42 film F Zootopia
+- Englisch Deutsch Geprüft von 17:12 cloth. constrictive {adv} eng [einengend] Wen Ger 17:08 to declare three days of
++ Deutsch Geprüft von 17:44 filled with anticipation {adv} vorfreudig pol ely 17:42 film F Zootopia 2 [original title, used in the US] [Jared Bush, Byron Howard] Zoomania 2 Lex jpx Wen 17:41 immigrant pack [pej.] Einwander
+- von 17:12 cloth. constrictive {adv} eng [einengend] Wen Ger 17:08 to declare three days of national mourning eine dreitägige Staatstrauer anordnen BHM Ger 16:43 fish T (eyespot) kribensis [Pelvicachromis subocellatus] Au
++ Bush, Byron Howard] Zoomania 2 Lex jpx Wen 17:41 immigrant pack [pej.] Einwandererpack {n} [ugs.] [pej.] ely joe Wen 17:36 med. spec. mors in tabula [death
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
