@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-20T08:26:42+00:00 (UTC)
+Last check: 2026-12-21T09:12:34+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 5 changed; 47 unchanged; 0 baseline; 8 unavailable.
+Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -26,10 +26,10 @@ Summary: 5 changed; 47 unchanged; 0 baseline; 8 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 18, 2026 (22:22 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 20, 2026 (00:03 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 18, 2026 (22:22 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 20, 2026 (00:03 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 20, 2026 (00:03 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 21, 2026 (08:02 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 20, 2026 (00:03 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 21, 2026 (08:02 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -46,27 +46,10 @@ Summary: 5 changed; 47 unchanged; 0 baseline; 8 unavailable.
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
-
-### Review required — ACCA qualification syllabus and policy
-- Previous page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
-- Mapped learning areas to review: ACCA, Applied Knowledge, Applied Skills, Strategic Professional
-- Current page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
-- **Detected text differences (for review only):**
-```text
-- ACCA? ACCA Membership and Fellowship Career Navigator ACCA accountancy qualifications Getting started with ACCA Accounting school
-+ ACCA? ACCA Membership and Fellowship Career Navigator ACCA Advantage: UK university programme ACCA accountancy qualifications Getting started with ACCA Early careers
-- Navigator ACCA accountancy qualifications Getting started with ACCA Accounting school leaver programmes Graduates Foundations in accountancy Working and studying internationally Fees
-+ programme ACCA accountancy qualifications Getting started with ACCA Early careers AAT to ACCA Foundations in accountancy Working and studying internationally Fees
-- ACCA Qualification develop? CPD for your ACCA members ACCA Approved Employer programme What is the Approved
-+ ACCA Qualification develop? CPD for your ACCA members ACCA Apprenticeships About apprenticeships Our apprenticeships Costs and funding Recruiting an apprentice FAQs Resource centre ACCA Approved Employer programme What i
-- recognition Member networks AB magazine Sectors and industries Public practice and SMP Internal audit Public sector
-+ recognition Member networks AB magazine Sectors and industries Big 4 and Mid-tiers Public practice and SMP Internal audit Public sector
-- Auditing and reporting standards Regulatory factsheets and guidelines Advocacy and mentoring Become an advocate Become a
-+ Auditing and reporting standards Regulatory factsheets and guidelines Monitoring and statutory regulation Advocacy and mentoring Early Careers Ambassador Hub Become
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
+  - Fetch issue: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Found
 | UNCHANGED | CIMA/CGMA qualification syllabus and policy | AICPA & CIMA | [Open source](https://www.aicpa-cima.com/resources/landing/cgma-professional-qualification) |
 | UNCHANGED | Jira product documentation and release changes | Atlassian | [Open source](https://support.atlassian.com/jira-software-cloud/) |
 | UNCHANGED | Scrum framework | Scrum Guides | [Open source](https://scrumguides.org/) |
@@ -92,20 +75,23 @@ Summary: 5 changed; 47 unchanged; 0 baseline; 8 unavailable.
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponibl
-+ français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
-- veut dire ? Archibald vous dit tout ! Emblèmes Belgique Le coq hardi, le chant des
-+ veut dire ? Archibald vous dit tout ! Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. Contes africains Cinq contes venus de Côte d'Ivoire, de République
-- gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. Destination francophonie 
-+ gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! Bibliothèque numérique N'achetez plus
-- font du français une langue vivante et en constante évolution. Partenaires Apprenez le français plus facilement avec l’application
-+ gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et disponible partout dans le monde ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Serious game 
+- français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
++ français, du niveau débutant au niveau avancé. Recommandé APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'application APPRENDRE EV@LANG, conçue pa
+- questions que l'on se pose devant une peinture. Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. DDF, le Dictionnaire des francophones Particip
++ questions que l'on se pose devant une peinture. Emblèmes Belgique Le coq hardi, le chant des
+- gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée et
++ gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. La famille tout écran Une
+- gestion des écrans vous invite chez elle ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur
++ gestion des écrans vous invite chez elle ! Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Bibliothèque numérique N'achetez plus vos classiques, l
+- (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Serious game Jouez à « Datak » et devenez un pro du big data ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos c
++ (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Partenaires Apprenez le français plus facilement avec l’application
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNCHANGED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+  - Fetch issue: HTTPError: HTTP Error 418: 
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -114,16 +100,16 @@ Summary: 5 changed; 47 unchanged; 0 baseline; 8 unavailable.
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.901 Übersetzungen – 2.758 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.927 Übersetzungen – 2.755 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.901 Übersetzungen – 2.758 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.320.927 Übersetzungen – 2.755 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:18 transp. driving slowly [emergency vehicles] Schonfahrt {f} pol jpx 08:17 shimmering [e.g. of air
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:49 biotech. gene delivery Genlieferung {f} pol eve 07:46 electr. tech. register transfer
-- transp. driving slowly [emergency vehicles] Schonfahrt {f} pol jpx 08:17 shimmering [e.g. of air on a hot dry day] Flirren {n} [geh.] ely jpx 08:16 to need sth. [only with impersonal subject] [require] etw. [Akk.] erford
-+ von 08:49 biotech. gene delivery Genlieferung {f} pol eve 07:46 electr. tech. register transfer level <RTL> Registertransferebene {f} [auch: Register-Transfer-Ebene] pol jpx 07:46 electr. Wheatstone bridge Wheatstonesche
-- etw. [Akk.] erfordern [nur mit Sachsubjekt] pol jpx 08:15 med. diseases in women Erkrankungen {pl} bei Frauen pol jpx 08:14 stocks bullish breakout bullischer Breakout
-+ level <RTL> Registertransferebene {f} [auch: Register-Transfer-Ebene] pol jpx 07:46 electr. Wheatstone bridge Wheatstonesche Messbrücke {f} [alt] pol jpx 07:45 electr. cold alignment Abgleich {m}
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.927 Übersetzungen – 2.755 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.986 Übersetzungen – 2.730 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.320.927 Übersetzungen – 2.755 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.320.986 Übersetzungen – 2.730 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:49 biotech. gene delivery Genlieferung {f} pol eve 07:46 electr. tech. register transfer level <RTL> Registertransferebene {f} [auch: Register-Transfer-Ebene] pol 
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:01 phys. radiative properties Strahlungseigenschaften {pl} pol jpx 10:01 phys. radiative transport Strahlungstransport {m}
+- level <RTL> Registertransferebene {f} [auch: Register-Transfer-Ebene] pol jpx 07:46 electr. Wheatstone bridge Wheatstonesche Messbrücke {f} [alt] pol jpx 07:45 electr. cold alignment Abgleich {m}
++ 10:01 phys. radiative properties Strahlungseigenschaften {pl} pol jpx 10:01 phys. radiative transport Strahlungstransport {m} pol jpx 10:01 to create bad blood [dated]
+- Wheatstone bridge Wheatstonesche Messbrücke {f} [alt] pol jpx 07:45 electr. cold alignment Abgleich {m} im kalten Zustand [Elektronenstrahlschweißen] pol jpx 07:44 electr. leakage current Ableitungsstrom {m}
++ 10:01 phys. radiative transport Strahlungstransport {m} pol jpx 10:01 to create bad blood [dated] [idiom] böses Blut machen [Redewendung] pol jpx 10:01 to make bad blood [dated]
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
