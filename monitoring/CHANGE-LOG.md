@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-22T09:12:46+00:00 (UTC)
+Last check: 2026-12-23T08:54:42+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 6 changed; 43 unchanged; 0 baseline; 11 unavailable.
+Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -12,31 +12,10 @@ Summary: 6 changed; 43 unchanged; 0 baseline; 11 unavailable.
 | UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 | UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
-
-### Review required — Indian income tax
-- Previous page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to PAN & TAN application for Issuance / Update through NSDL +91-20-27218080 07:00 hrs - 23:0
-- Mapped learning areas to review: income tax, TDS/TCS, tax compliance
-- Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December 2026, 08:00 Hrs. onwards, our support lines will operate 24x7 until 23:59 Hrs. on 31st December 2026. Tax Infor
-- **Detected text differences (for review only):**
-```text
-- 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax
-+ 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26)
-- 1800 419 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network -
-+ 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December
-- 0025 +91-80-46122000 +91-80-61464700 08:00 hrs - 20:00 hrs (Monday to Friday) Tax Information Network - NSDL Queries related to
-+ 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December 2026, 08:00 Hrs. onwards, our support lines will operate 24x7 until 23:59 Hrs. on 31st December 2026. Tax Informat
-- in the Official Gazette. Click here Read more 18 Nov 2026 SMS Campaign Dear AAXXXXXX1D, ITR
-+ in the Official Gazette. Click here Read more 15 Dec 2026 SMS Campaign Dear AAXXXXXX1D, Time for quick DSC check on its… Read more 18 Nov 2026 SMS Campaign Dear AAXXXXXX1D, ITR
-- A.Y. 2026-27 is due by 21-Nov… Read more 18 Nov 2026 SMS Campaign Dear AAXXXXXX1D, Time for quick
-+ A.Y. 2026-27 is due by 21-Nov… Read more 17 Dec 2026 E-Mail Campaign Refund Failure due to Name
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
 | UNCHANGED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 | UNCHANGED | IFRS accounting standards | IFRS Foundation | [Open source](https://www.ifrs.org/issued-standards/list-of-standards/) |
-| UNAVAILABLE | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
-  - Fetch issue: URLError: <urlopen error [Errno 101] Network is unreachable>
+| UNCHANGED | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
 | UNCHANGED | Microsoft Excel | Microsoft Support | [Open source](https://support.microsoft.com/excel) |
 | UNCHANGED | Power BI | Microsoft Learn | [Open source](https://learn.microsoft.com/power-bi/) |
 | CHANGED — REVIEW REQUIRED | Python | Python Software Foundation | [Open source](https://docs.python.org/3/whatsnew/) |
@@ -47,10 +26,10 @@ Summary: 6 changed; 43 unchanged; 0 baseline; 11 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 21, 2026 (08:02 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 22, 2026 (08:29 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 21, 2026 (08:02 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 22, 2026 (08:29 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 22, 2026 (08:29 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 22, 2026 (08:29 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -64,7 +43,19 @@ Summary: 6 changed; 43 unchanged; 0 baseline; 11 unavailable.
 | UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
 | UNCHANGED | US CPA licensure and jurisdiction requirements | NASBA | [Open source](https://nasba.org/licensure/) |
-| UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
+| CHANGED — REVIEW REQUIRED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
+
+### Review required — Enrolled Agent and Special Enrollment Examination
+- Previous page excerpt: Enrolled agents | Internal Revenue Service Skip to main content An official website of the United States government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search IRS tasks, forms, and answers Suggestions Information Menu Sign in Individual 
+- Mapped learning areas to review: Enrolled Agent, US individual tax, US business tax, IRS representation
+- Current page excerpt: Enrolled agents | Internal Revenue Service Skip to main content An official website of the United States government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search IRS tasks, forms, and answers Suggestions Information Menu Sign in Individual 
+- **Detected text differences (for review only):**
+```text
+- agents Enrolled agent program More In Tax Pros Enrolled agents Enrolled agent news Enrolled agent information
++ agents Enrolled agent program More In Tax Pros Data breach reporting Enrolled agents Enrolled agent news Enrolled agent information
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
@@ -85,21 +76,7 @@ Found
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
-
-### Review required — German learning curriculum
-- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- Mapped learning areas to review: German, pronunciation, listening, conversation
-- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- **Detected text differences (for review only):**
-```text
-- For teachers New every day: our latest content Das Pfandsystem kann mehr Bis zu 25 Cent
-+ For teachers New every day: our latest content So gefährlich ist das Internet für Kinder Eine Studie zeigt: Sexuelle Übergriffe gegen Kinder und Jugendliche sind auf Social Media ein sehr großes Problem. B1 | 22.12.2026 
-- Jetzt regiert ihr erster Ministerpräsident. B1 | 11.12.2026 Wer macht den besten Käsekuchen? Für viele gibt es nichts Besseres als ein Stück Käsekuchen. Doch es gibt verschiedene Möglichkeiten, ihn zu backen. B2 | 09.12.
-+ Jetzt regiert ihr erster Ministerpräsident. B1 | 11.12.2026 Nicos Weg now available in Kiswahili! The new
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | CHANGED — REVIEW REQUIRED | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
@@ -110,23 +87,22 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé APPRENDRE EV@LANG Quel est votre niveau à l'écrit
-+ français, du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française TV5MONDE+ Regardez des films, des séries
-- EV@LANG, conçue par l’AUF et France Éducation International. Destination francophonie Chaque semaine, découvrez celles et ceux
-+ EV@LANG, conçue par l’AUF et France Éducation International. Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. La famille tout écran Une famille connectée
-- français une langue vivante et en constante évolution. Serious game Jouez à « Datak » et devenez un pro du big data ! DDF, le Dictionnaire des francophones Participez au Dictionnaire
-+ français une langue vivante et en constante évolution. DDF, le Dictionnaire des francophones Participez au Dictionnaire
-- veut dire ? Archibald vous dit tout ! Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco
-+ veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak » et devenez un pro du big data ! La dictée
-- Archibald vous dit tout ! Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la ga
-+ Jouez à « Datak » et devenez un pro du big data ! La dictée d'Archibald (Mots d'ailleurs) Archi simple
+- français, du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez
++ français, du niveau débutant au niveau avancé. Recommandé La dictée d'Archibald (Mots d'ailleurs) Archi simple et
+- débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française TV5MONDE+ Regardez des films, des séries et des reportages g
++ du niveau débutant au niveau avancé. Recommandé La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! DDF, le Dictionnaire des francophones Participez au Dictionnaire
+- veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak » et
++ veut dire ? Archibald vous dit tout ! Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco »
+- et devenez un pro du big data ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et
++ et devenez un pro du big data ! Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée
+- devenez un pro du big data ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Partenaires Apprenez le français plus facilement avec l’application
++ wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! Emblèmes France La Marseillaise, le coq, Libert
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
-  - Fetch issue: HTTPError: HTTP Error 418: 
+| UNCHANGED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -135,16 +111,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.320.986 Übersetzungen – 2.730 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.018 Übersetzungen – 2.692 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.320.986 Übersetzungen – 2.730 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.321.018 Übersetzungen – 2.692 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:01 phys. radiative properties Strahlungseigenschaften {pl} pol jpx 10:01 phys. radiative transport Strahlungstransport {m}
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 07:35 droopy arse [Br.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass [Am.] [vulg.] [pej.]
-- 10:01 phys. radiative properties Strahlungseigenschaften {pl} pol jpx 10:01 phys. radiative transport Strahlungstransport {m} pol jpx 10:01 to create bad blood
-+ [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass [Am.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:32 rolling [of a ship] Geschaukel {n} [ugs.] [eines Schiffes] pol jpx 07:31 ind. pusher 
-- 10:01 phys. radiative transport Strahlungstransport {m} pol jpx 10:01 to create bad blood [dated] [idiom] böses Blut machen [Redewendung] pol jpx 10:01 to make bad blood [dated] [idiom] böses Blut machen [Redewendung] po
-+ 07:31 ind. pusher furnace Stoßofen {m} pol jpx 07:31 hort. stumpery [Br.] Stumpery {f} [Baumstumpfgarten, Wurzelnaturmodul] pol jpx Voice: Düsseldorf Airport by fallboygo konzentriertes
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.018 Übersetzungen – 2.692 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.321.018 Übersetzungen – 2.692 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 07:35 droopy arse [Br.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:54 tech. driving area [force-transmitting contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw. [Akk.] leicht abtupfen pol dep 08:21 che
+- 07:35 droopy arse [Br.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass [Am.] [vulg.] [pej.] Hängearsch
++ dep 08:21 chem. geol. rutile standard Rutilstandard {m} for jpx dep 08:14 tech. terminal unit [e.g. of
+- [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass [Am.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:32 rolling [of a ship] Geschaukel {n}
++ chem. geol. rutile standard Rutilstandard {m} for jpx dep 08:14 tech. terminal unit [e.g. of a pipe] Entnahmestelle {f} [z. B. eines Rohrs] for jpx dep 07:59 naut. through-hull fittings [of ships]
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -167,16 +143,7 @@ Found
 - Current page excerpt: MIT OpenCourseWare | Free Online Course Materials menu Give Now About OCW Help & Faqs Contact Us GIVE NOW about ocw help & faqs contact us Discover courses, materials, & teaching resources Search Search Explore OR Explore Are you new to OCW? Get Started Looking for teaching materials? Educators Start Here Unlocking knowledge, Empowering Minds. Free lecture notes, exams, and videos from MIT. No registration required. Learn More about the OCW mission keyboard_arrow_left Previous Support from learn
 - **Detected text differences (for review only):**
 ```text
-- Scholar Transportation New Courses keyboard_arrow_left Previous Next keyboard_arrow_right RES.21G-6001 | Non-Credit Choose to Study Russian for
-+ Scholar Transportation New Courses keyboard_arrow_left Previous Next keyboard_arrow_right MAS.S62 | Graduate Cryptocurrency Design and Engineering Instructors: Dr. Neha Narula , Dr. Ethan Heilman Topics: Business , Finan
-- Bess Rothman Topics: Humanities , Philosophy , Ethics RES.17-003 | Non-Credit Election Resource Hub Instructor: MIT Election Data + Science Lab Topics: Social Science , Political Science , American Politics New Courses k
-+ Bess Rothman Topics: Humanities , Philosophy , Ethics New Courses keyboard_arrow_left Previous Next keyboard_arrow_right MAS.S62 |
-- American Politics New Courses keyboard_arrow_left Previous Next keyboard_arrow_right RES.21G-6001 | Non-Credit Choose to Study Russian for
-+ , Ethics New Courses keyboard_arrow_left Previous Next keyboard_arrow_right MAS.S62 | Graduate Cryptocurrency Design and Engineering Instructors: Dr. Neha Narula , Dr. Ethan Heilman Topics: Business , Finance , Engineeri
-- Bess Rothman Topics: Humanities , Philosophy , Ethics RES.17-003 | Non-Credit Election Resource Hub Instructor: MIT Election Data + Science Lab Topics: Social Science , Political Science , American Politics New Courses k
-+ Bess Rothman Topics: Humanities , Philosophy , Ethics New Courses keyboard_arrow_left Previous Next keyboard_arrow_right MAS.S62 |
-- American Politics New Courses keyboard_arrow_left Previous Next keyboard_arrow_right RES.21G-6001 | Non-Credit Choose to Study Russian for
-+ , Ethics New Courses keyboard_arrow_left Previous Next keyboard_arrow_right MAS.S62 | Graduate Cryptocurrency Design and Engineering Instructors: Dr. Neha Narula , Dr. Ethan Heilman Topics: Business , Finance , Engineeri
+Fingerprint changed, but no word-level difference was isolated.
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
