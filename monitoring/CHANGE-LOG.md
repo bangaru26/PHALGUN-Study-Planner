@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-23T08:54:42+00:00 (UTC)
+Last check: 2026-12-24T09:00:07+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
+Summary: 5 changed; 45 unchanged; 0 baseline; 10 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -26,10 +26,10 @@ Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 22, 2026 (08:29 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 22, 2026 (08:29 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 24, 2026 (08:07 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 24, 2026 (08:07 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -43,19 +43,7 @@ Summary: 5 changed; 46 unchanged; 0 baseline; 9 unavailable.
 | UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
 | UNCHANGED | US CPA licensure and jurisdiction requirements | NASBA | [Open source](https://nasba.org/licensure/) |
-| CHANGED — REVIEW REQUIRED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
-
-### Review required — Enrolled Agent and Special Enrollment Examination
-- Previous page excerpt: Enrolled agents | Internal Revenue Service Skip to main content An official website of the United States government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search IRS tasks, forms, and answers Suggestions Information Menu Sign in Individual 
-- Mapped learning areas to review: Enrolled Agent, US individual tax, US business tax, IRS representation
-- Current page excerpt: Enrolled agents | Internal Revenue Service Skip to main content An official website of the United States government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search IRS tasks, forms, and answers Suggestions Information Menu Sign in Individual 
-- **Detected text differences (for review only):**
-```text
-- agents Enrolled agent program More In Tax Pros Enrolled agents Enrolled agent news Enrolled agent information
-+ agents Enrolled agent program More In Tax Pros Data breach reporting Enrolled agents Enrolled agent news Enrolled agent information
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
@@ -76,7 +64,23 @@ Found
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+
+### Review required — German learning curriculum
+- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- Mapped learning areas to review: German, pronunciation, listening, conversation
+- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- **Detected text differences (for review only):**
+```text
+- For teachers New every day: our latest content So gefährlich ist das Internet für Kinder Eine
++ For teachers New every day: our latest content Ein Segelboot, eine Familie – und eine Mission Seit 25 Jahren lebt die Familie Schwörer auf einem Segelboot. Ihre Mission: Sie wollen die Erde schützen. B2 | 23.12.2026 So g
+- auf Social Media ein sehr großes Problem. B1 | 22.12.2026 Das Pfandsystem kann mehr Bis zu
++ auf Social Media ein sehr großes Problem. B1 | 22.12.2026 Schneeschuhwandern in der Schweiz Es ist nicht nur Sport, sondern hat auch einen meditativen Charakter. Unterwegs mit einem Tourguide. C1 | 22.12.2026 Das Pfandsy
+- untersuchen Forschende mit einer Konzertreihe. B1 | 15.12.2026 Im Weihnachtsstress Weihnachten gilt als wichtiges Familienfest, läuft aber oft nicht so harmonisch ab wie gewünscht. Dafür gibt es Gründe. C1 | 15.12.2026 E
++ untersuchen Forschende mit einer Konzertreihe. B1 | 15.12.2026 Nicos Weg now available in Kiswahili! The new
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | CHANGED — REVIEW REQUIRED | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
@@ -87,22 +91,23 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez
-+ français, du niveau débutant au niveau avancé. Recommandé La dictée d'Archibald (Mots d'ailleurs) Archi simple et
-- débutant au niveau avancé. Recommandé Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française TV5MONDE+ Regardez des films, des séries et des reportages g
-+ du niveau débutant au niveau avancé. Recommandé La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! DDF, le Dictionnaire des francophones Participez au Dictionnaire
-- veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak » et
-+ veut dire ? Archibald vous dit tout ! Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco »
-- et devenez un pro du big data ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et
-+ et devenez un pro du big data ! Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée
-- devenez un pro du big data ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Partenaires Apprenez le français plus facilement avec l’application
-+ wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! Emblèmes France La Marseillaise, le coq, Libert
+- français, du niveau débutant au niveau avancé. Recommandé La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! DDF, le Dictionnaire des francophones Participez au Dictionnaire des francophones ! 
++ français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
+- veut dire ? Archibald vous dit tout ! Contes africains Cinq contes venus de Côte d'Ivoire,
++ veut dire ? Archibald vous dit tout ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français une langue vivante et en constante évolution. Contes africains Cinq contes venus de Côte d'Ivoi
+- Congo, du Sénégal, du Mali et du Cameroun. Quèsaco Sur un ton décalé, drôle et moderne,
++ Congo, du Sénégal, du Mali et du Cameroun. Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Emblèmes Belgique Le coq hardi, le chant des Wallons, l
+- questions que l'on se pose devant une peinture. Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la pla
++ questions que l'on se pose devant une peinture. La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Serious game Jouez à « Datak » et
+- et devenez un pro du big data ! Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée
++ et devenez un pro du big data ! Partenaires Apprenez le français plus facilement avec l’application
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNCHANGED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+  - Fetch issue: HTTPError: HTTP Error 418: 
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -111,16 +116,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.018 Übersetzungen – 2.692 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.321.018 Übersetzungen – 2.692 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 07:35 droopy arse [Br.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:54 tech. driving area [force-transmitting contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw. [Akk.] leicht abtupfen pol dep 08:21 che
-- 07:35 droopy arse [Br.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass [Am.] [vulg.] [pej.] Hängearsch
-+ dep 08:21 chem. geol. rutile standard Rutilstandard {m} for jpx dep 08:14 tech. terminal unit [e.g. of
-- [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:35 droopy ass [Am.] [vulg.] [pej.] Hängearsch {m} [vulg.] [pej.] pol jpx 07:32 rolling [of a ship] Geschaukel {n}
-+ chem. geol. rutile standard Rutilstandard {m} for jpx dep 08:14 tech. terminal unit [e.g. of a pipe] Entnahmestelle {f} [z. B. eines Rohrs] for jpx dep 07:59 naut. through-hull fittings [of ships]
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.067 Übersetzungen – 2.651 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.321.067 Übersetzungen – 2.651 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:54 tech. driving area [force-transmitting contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw.
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:20 waxed and polished {adj} {past-p} [floor] gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw.
+- area [force-transmitting contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw. [Akk.] leicht
++ {past-p} [floor] gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw. [Akk.] schwarz
+- contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw. [Akk.] leicht abtupfen pol
++ gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw. [Akk.] schwarz herstellen nit
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
