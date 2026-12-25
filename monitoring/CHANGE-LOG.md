@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-24T09:00:07+00:00 (UTC)
+Last check: 2026-12-25T09:13:10+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 5 changed; 45 unchanged; 0 baseline; 10 unavailable.
+Summary: 7 changed; 45 unchanged; 0 baseline; 8 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -26,10 +26,10 @@ Summary: 5 changed; 45 unchanged; 0 baseline; 10 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 24, 2026 (08:07 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 23, 2026 (08:04 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 24, 2026 (08:07 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 24, 2026 (08:07 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 25, 2026 (07:59 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 24, 2026 (08:07 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 25, 2026 (07:59 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -46,10 +46,27 @@ Summary: 5 changed; 45 unchanged; 0 baseline; 10 unavailable.
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
 | UNAVAILABLE | US GAAP and FASB updates | Financial Accounting Standards Board | [Open source](https://www.fasb.org/standards) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNAVAILABLE | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
-  - Fetch issue: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
-The last 30x error message was:
-Found
+| CHANGED — REVIEW REQUIRED | ACCA qualification syllabus and policy | ACCA | [Open source](https://www.accaglobal.com/gb/en/student.html) |
+
+### Review required — ACCA qualification syllabus and policy
+- Previous page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
+- Mapped learning areas to review: ACCA, Applied Knowledge, Applied Skills, Strategic Professional
+- Current page excerpt: ACCA Students | Accountancy Students | ACCA Global The global body for professional accountants About us Search jobs Find an accountant Technical resources Help & support Apply now MyACCA Global Americas Europe Middle East Africa Asia Americas Canada USA Bahamas Barbados Bermuda Cayman Islands Guyana Jamaica OECS Trinidad & Tobago Virgin Islands (British) Europe United Kingdom Ireland Armenia Azerbaijan Belarus Czech Republic Estonia Georgia Hungary Latvia Lithuania Poland Russia Slovakia Ukrain
+- **Detected text differences (for review only):**
+```text
+- ACCA? ACCA Membership and Fellowship Career Navigator ACCA Advantage: UK university programme ACCA accountancy qualifications Getting started with ACCA Early careers
++ ACCA? ACCA Membership and Fellowship Career Navigator ACCA accountancy qualifications Getting started with ACCA Accounting school
+- programme ACCA accountancy qualifications Getting started with ACCA Early careers AAT to ACCA Foundations in accountancy Working and studying internationally Fees
++ Navigator ACCA accountancy qualifications Getting started with ACCA Accounting school leaver programmes Graduates Foundations in accountancy Working and studying internationally Fees
+- ACCA Qualification develop? CPD for your ACCA members ACCA Apprenticeships About apprenticeships Our apprenticeships Costs and funding Recruiting an apprentice FAQs Resource centre ACCA Approved Employer programme What i
++ ACCA Qualification develop? CPD for your ACCA members ACCA Approved Employer programme What is the Approved
+- recognition Member networks AB magazine Sectors and industries Big 4 and Mid-tiers Public practice and SMP Internal audit Public sector
++ recognition Member networks AB magazine Sectors and industries Public practice and SMP Internal audit Public sector
+- Corporate and SME sector Practising certificates and licences Do I need a practising certificate? Become a registered auditor in South Africa Sustainability
++ Corporate and SME sector Practising certificates and licences Practising certificate Practising certificate Become a registered auditor in South Africa Sustainability
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | CIMA/CGMA qualification syllabus and policy | AICPA & CIMA | [Open source](https://www.aicpa-cima.com/resources/landing/cgma-professional-qualification) |
 | UNCHANGED | Jira product documentation and release changes | Atlassian | [Open source](https://support.atlassian.com/jira-software-cloud/) |
 | UNCHANGED | Scrum framework | Scrum Guides | [Open source](https://scrumguides.org/) |
@@ -62,25 +79,21 @@ Found
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | UNCHANGED | Microsoft Power Automate documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/power-automate/) |
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
-| UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
-| UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+| CHANGED — REVIEW REQUIRED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 
-### Review required — German learning curriculum
-- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
-- Mapped learning areas to review: German, pronunciation, listening, conversation
-- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+### Review required — Python release and security updates
+- Previous page excerpt: Download Python | Python.org Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets. Skip to content ▼ Close Python PSF Docs PyPI Jobs Community ▲ The Python Network Donate ≡ Menu Search This Site GO A A Smaller Larger Reset Socialize LinkedIn Mastodon Chat on IRC Twitter About Applications Quotes Getting Started Help Downloads All releases Source code Windows macOS Android iOS Other Pla
+- Mapped learning areas to review: Python, automation, data processing
+- Current page excerpt: Download Python | Python.org Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets. Skip to content ▼ Close Python PSF Docs PyPI Jobs Community ▲ The Python Network Donate ≡ Menu Search This Site GO A A Smaller Larger Reset Socialize LinkedIn Mastodon Chat on IRC Twitter About Applications Quotes Getting Started Help Downloads All releases Source code Windows macOS Android iOS Other Pla
 - **Detected text differences (for review only):**
 ```text
-- For teachers New every day: our latest content So gefährlich ist das Internet für Kinder Eine
-+ For teachers New every day: our latest content Ein Segelboot, eine Familie – und eine Mission Seit 25 Jahren lebt die Familie Schwörer auf einem Segelboot. Ihre Mission: Sie wollen die Erde schützen. B2 | 23.12.2026 So g
-- auf Social Media ein sehr großes Problem. B1 | 22.12.2026 Das Pfandsystem kann mehr Bis zu
-+ auf Social Media ein sehr großes Problem. B1 | 22.12.2026 Schneeschuhwandern in der Schweiz Es ist nicht nur Sport, sondern hat auch einen meditativen Charakter. Unterwegs mit einem Tourguide. C1 | 22.12.2026 Das Pfandsy
-- untersuchen Forschende mit einer Konzertreihe. B1 | 15.12.2026 Im Weihnachtsstress Weihnachten gilt als wichtiges Familienfest, läuft aber oft nicht so harmonisch ab wie gewünscht. Dafür gibt es Gründe. C1 | 15.12.2026 E
-+ untersuchen Forschende mit einer Konzertreihe. B1 | 15.12.2026 Nicos Weg now available in Kiswahili! The new
+- versions of Python 3.16? Pre-releases , Docker images 🐍⚡Support Python for everyone by grabbing a 30% discount on PyCharm- ALL proceeds go to the Python Software Foundation! GET 30% OFF PYCHARM Active Python releases For
++ versions of Python 3.16? Pre-releases , Docker images Active Python releases For more information visit the
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
+| UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
+| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | CHANGED — REVIEW REQUIRED | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
@@ -91,23 +104,42 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! DDF, le Dictionnaire des francophones Participez au Dictionnaire des francophones ! 
-+ français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
-- veut dire ? Archibald vous dit tout ! Contes africains Cinq contes venus de Côte d'Ivoire,
-+ veut dire ? Archibald vous dit tout ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français une langue vivante et en constante évolution. Contes africains Cinq contes venus de Côte d'Ivoi
-- Congo, du Sénégal, du Mali et du Cameroun. Quèsaco Sur un ton décalé, drôle et moderne,
-+ Congo, du Sénégal, du Mali et du Cameroun. Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Emblèmes Belgique Le coq hardi, le chant des Wallons, l
-- questions que l'on se pose devant une peinture. Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la pla
-+ questions que l'on se pose devant une peinture. La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Serious game Jouez à « Datak » et
-- et devenez un pro du big data ! Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La famille tout écran Une famille connectée
-+ et devenez un pro du big data ! Partenaires Apprenez le français plus facilement avec l’application
+- B1 B2 Diplôme de français des relations internationales A2 B1 B2 Découvrir tout Collections éditeurs Adomania, vies
++ B1 B2 Diplôme de français des relations internationales B1 B2 Découvrir tout Collections éditeurs Adomania, vies
+- français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
++ français, du niveau débutant au niveau avancé. Recommandé Serious game Jouez à « Datak » et devenez un pro du big data ! TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateform
+- veut dire ? Archibald vous dit tout ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français une langue vivante et en constante évolution. Contes africains Cinq contes venus de Côte d'Ivoi
++ veut dire ? Archibald vous dit tout ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit
+- EV@LANG, conçue par l’AUF et France Éducation International. La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle
++ EV@LANG, conçue par l’AUF et France Éducation International. Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles
+- famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les
++ hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
-| UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
+| CHANGED — REVIEW REQUIRED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
+
+### Review required — French grammar and vocabulary
+- Previous page excerpt: Bonjour ! - Lawless French - Online French Learning French lessons and language tools from Laura K Lawless Chatbot Cool Tools Pronommeur Subjunctivisor Verb Deconjugator Verb Tables Daily Practice FAQ French 101 P w LF Search Welcome! About LKL Beyond Lawless French French Essentials French for Beginners Frequently Asked Questions Independent Study Lessons by Level Log in Online Learning Tips Relearning French Sitemap Subscribe to Lawless French Support LF Teachers’ Tips and Tools The Fine Print
+- Mapped learning areas to review: French, grammar, vocabulary
+- Current page excerpt: Bonjour ! - Lawless French - Online French Learning French lessons and language tools from Laura K Lawless Chatbot Cool Tools Pronommeur Subjunctivisor Verb Deconjugator Verb Tables Daily Practice FAQ French 101 P w LF Search Welcome! About LKL Beyond Lawless French French Essentials French for Beginners Frequently Asked Questions Independent Study Lessons by Level Log in Online Learning Tips Relearning French Sitemap Subscribe to Lawless French Support LF Teachers’ Tips and Tools The Fine Print
+- **Detected text differences (for review only):**
+```text
+- monthly donation . What’s New at Lawless French? Thank You in French There are many different ways to
++ monthly donation . What’s New at Lawless French? Histoire d'animaux Learn some fun idioms featuring animals while practicing your French listening comprehension in this cute bilingual tail tale. Numbers 10-19
+- What’s New at Lawless French? Thank You in French There are many different ways to express gratitude in
++ animals while practicing your French listening comprehension in this cute bilingual tail tale. Numbers 10-19 Learn the French numbers 10 to 19 then test your comprehension with random numbers. Noël à fond We may not all 
+- Lawless French? Thank You in French There are many different ways to express gratitude in French, from a simple thank you to ultra-polite expressions of appreciation. Learn how
++ vocabulary that goes with them. Plus there are lots of fun practice exercises ✍️ to help you keep your language skills sharp over the
+- gratitude in French, from a simple thank you to ultra-polite expressions of appreciation. Learn how to thank everyone for everything with these French expressions related to gratitude. Present Participle: Adjectives and 
++ of fun practice exercises ✍️ to help you keep your language skills sharp over the holiday period. Joyeux Noël ! Meilleurs vœux ! My best wishes to you as you read this lesson on the French
+- Present Participle: Adjectives and Nouns When used as a noun or adjective, the present participle follows the same agreement rules as other nouns and adjectives, and some verbs have a different present participle conjuga
++ vœux ! My best wishes to you as you read this lesson on the French expression meilleurs vœux
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
-  - Fetch issue: HTTPError: HTTP Error 418: 
+| UNCHANGED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -116,16 +148,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.067 Übersetzungen – 2.651 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.321.048 Übersetzungen – 2.671 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.321.067 Übersetzungen – 2.651 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:54 tech. driving area [force-transmitting contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw.
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:20 waxed and polished {adj} {past-p} [floor] gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw.
-- area [force-transmitting contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw. [Akk.] leicht
-+ {past-p} [floor] gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw. [Akk.] schwarz
-- contact surface] Mitnehmerfläche {f} dep joe 08:22 to dab sth. gently (off) etw. [Akk.] leicht abtupfen pol
-+ gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw. [Akk.] schwarz herstellen nit
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.067 Übersetzungen – 2.651 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.089 Übersetzungen – 2.628 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.321.067 Übersetzungen – 2.651 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.321.089 Übersetzungen – 2.628 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:20 waxed and polished {adj} {past-p} [floor] gewachst und gebohnert [Boden] Wen
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:03 pol. Porky Pig Party [pej.] [coined by Elon Musk to mock the two party system in the US as an alleged unity party] <PPP> Schweinchen-Dick-Partei {f} [in deutsch
+- Deutsch Geprüft von 09:20 waxed and polished {adj} {past-p} [floor] gewachst und gebohnert [Boden] Wen joe 08:26 to bootleg sth. [produce illegally] etw. [Akk.] schwarz herstellen nit dep 08:26 sports to blast bomben [Sp
++ pol coc joe Ger 09:59 med. cardiac {adj} [affected with heart disease, e.g. patient] herzkrank [z. B.
+- dep 08:16 to smash sth. to bits with a pickax [e.g. a gravestone] etw. [Akk.] zerpickeln [selten] Dra
++ joe Ger 09:59 med. cardiac {adj} [affected with heart disease, e.g. patient] herzkrank [z. B. Patient] bom pol Ger 09:58 I myself {pron} [e.g. I myself did it. / I did
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
