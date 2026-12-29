@@ -1,6 +1,6 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-28T09:58:29+00:00 (UTC)
+Last check: 2026-12-29T09:45:09+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
@@ -26,10 +26,10 @@ Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 27, 2026 (07:49 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 28, 2026 (09:50 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 27, 2026 (07:49 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 28, 2026 (09:50 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 28, 2026 (09:50 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 28, 2026 (09:50 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -75,12 +75,16 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
-+ français, du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Quèsaco Sur un to
-- veut dire ? Archibald vous dit tout ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français une langue vivante et en constante évolution. Contes africains Cinq contes venus de Côte d'Ivoi
-+ veut dire ? Archibald vous dit tout ! La famille tout écran Une famille connectée et un peu dépassée dans la gestion des écrans vous invite chez elle ! DDF, le Dictionnaire des francophones Participez au Dictionnaire
-- d’une langue mondialement partagée : vivante et libre. Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Bibliothèque numéri
-+ d’une langue mondialement partagée : vivante et libre. Partenaires Apprenez le français plus facilement avec l’application
+- B2 avancé OK Collection Première classe Série d'exercices Vocabulaire : les meubles et les couleurs Série d'exercices Grammaire : le présent de l'indicatif
++ B2 avancé OK Collection Première classe Série d'exercices Noël Série d'exercices Grammaire : le passé composé des
+- et les couleurs Série d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit
++ Série d'exercices Noël Série d'exercices Grammaire : le passé composé des verbes en -er Collection Adomania, vies de collégiens Le site gratuit
+- d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit pour améliorer facilement sa compréhension
++ le passé composé des verbes en -er Collection Adomania, vies de collégiens Le site gratuit pour améliorer facilement sa compréhension
+- français, du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des
++ français, du niveau débutant au niveau avancé. Recommandé Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. APPRENDRE EV@LANG Quel est votre niv
+- du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Quèsaco Sur
++ et disponible partout dans le monde ! Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Serious
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -96,16 +100,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.138 Übersetzungen – 2.598 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.167 Übersetzungen – 2.591 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.321.138 Übersetzungen – 2.598 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.321.167 Übersetzungen – 2.591 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 07:37 fixed match [in sports betting] manipuliertes Spiel {n} [bei Sportwetten] [auch fig.] pol eve 07:32 acc. intra-group book gain Zwischenergebnis
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:04 print to photoset sth. etw. [Akk.] im Lichtsatz herstellen nit dep 08:04 constr. to mix sth. [cement] etw. [Akk.] anmachen [Mörtel] nit dep 07:44 performative {
-- manipuliertes Spiel {n} [bei Sportwetten] [auch fig.] pol eve 07:32 acc. intra-group book gain Zwischenergebnis {n} Wen jpx 07:31 soiled {adj} [filthy] versifft [ugs.]
-+ done for show] showmäßig [pej.] [aufgesetzt, aufmerksamkeitshaschend] pol jpx 07:42 gastr. dining table for staff [e.g. in the kitchen of a restaurant] Personaltisch {m} Wen jpx 07:42 constr. reinforcing ironwork {sg} Ar
-- acc. intra-group book gain Zwischenergebnis {n} Wen jpx 07:31 soiled {adj} [filthy] versifft [ugs.] [salopp] [verschmutzt, verdreckt] eve jpx 07:30 geol. hydro. spring outlet Quellaustritt {m} pol jpx 07:29 electr. frequ
-+ kitchen of a restaurant] Personaltisch {m} Wen jpx 07:42 constr. reinforcing ironwork {sg} Armierungseisen {pl} Wen jpx Voice: Düsseldorf Airport by fallboygo Knöchel by
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.167 Übersetzungen – 2.591 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.321.167 Übersetzungen – 2.591 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:04 print to photoset sth. etw. [Akk.] im Lichtsatz herstellen nit dep 08:04 constr. to mix sth. [cement] etw. [Akk.] anmachen [Mörtel] nit dep 07:44 performative {
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:27 tech. hexagon slotted castle nut [high form] [ISO 7036] Kronenmutter {f} [hohe Form] [DIN 935/ISO 7036] pol joe 10:25 (as) still as a mouse {adj} {adv} mucksmäu
+- [Akk.] anmachen [Mörtel] nit dep 07:44 performative {adj} [pej.] [made or done for show] showmäßig [pej.] [aufgesetzt, aufmerksamkeitshaschend] pol jpx 07:42 gastr. dining table for staff
++ joe 10:25 (as) still as a mouse {adj} {adv} mucksmäuschenstill eve joe 09:51 Don't get sassy with me. Werd (mir) nicht frech! [ugs.] pol Wen 09:40 theatre Christmas pageant Weihnachtsspiel {n}
+- done for show] showmäßig [pej.] [aufgesetzt, aufmerksamkeitshaschend] pol jpx 07:42 gastr. dining table for staff [e.g. in the kitchen of a restaurant] Personaltisch {m}
++ with me. Werd (mir) nicht frech! [ugs.] pol Wen 09:40 theatre Christmas pageant Weihnachtsspiel {n} pol eve 07:59 person in search of advice Rat Suchender {m} pol
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
