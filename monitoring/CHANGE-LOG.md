@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-29T09:45:09+00:00 (UTC)
+Last check: 2026-12-30T09:35:36+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
+Summary: 8 changed; 43 unchanged; 0 baseline; 9 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -12,7 +12,27 @@ Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 | UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 | UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+| CHANGED — REVIEW REQUIRED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+
+### Review required — Indian income tax
+- Previous page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December 2026, 08:00 Hrs. onwards, our support lines will operate 24x7 until 23:59 Hrs. on 31st December 2026. Tax Infor
+- Mapped learning areas to review: income tax, TDS/TCS, tax compliance
+- Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December 2026, 08:00 Hrs. onwards, our support lines will operate 24x7 until 23:59 Hrs. on 31st December 2026. Tax Infor
+- **Detected text differences (for review only):**
+```text
+- Stay ahead with real-time notifications and critical announcements 16 Dec 2026 News Circular CBDT has notified the
++ Stay ahead with real-time notifications and critical announcements 29 Dec 2026 News Circular CBDT, through the Directorate
+- and critical announcements 16 Dec 2026 News Circular CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026,
++ and critical announcements 29 Dec 2026 News Circular CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission
+- Dec 2026 News Circular CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C
++ Directorate of Income Tax (Systems), has notified the procedure for registration and submission of statements reporting crypto-asset transactions in Form No. 167, under Section 509 of the Income-tax Act, 2025, read with 
+- 2026 News Circular CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C and 281D and
++ No. 167, under Section 509 of the Income-tax Act, 2025, read with Rule 243 of the Income-tax Rules, 2026, vide Notification No. 5 of 2026
+- has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C and 281D and Forms 173C and 173D for annual reporting by foreign companies claiming tax exemption and specified data centres, vide Notif
++ with Rule 243 of the Income-tax Rules, 2026, vide Notification No. 5 of 2026 dated 14th
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 | UNCHANGED | IFRS accounting standards | IFRS Foundation | [Open source](https://www.ifrs.org/issued-standards/list-of-standards/) |
 | UNCHANGED | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
@@ -26,10 +46,10 @@ Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 28, 2026 (09:50 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 28, 2026 (09:50 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 30, 2026 (07:26 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 30, 2026 (07:26 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -40,7 +60,21 @@ Summary: 4 changed; 46 unchanged; 0 baseline; 10 unavailable.
 | UNAVAILABLE | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
   - Fetch issue: URLError: <urlopen error timed out>
 | UNCHANGED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
-| UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
+| CHANGED — REVIEW REQUIRED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
+
+### Review required — Ministry of Corporate Affairs public announcements
+- Previous page excerpt: PIB Press Information Bureau Government of India English Releases January February March April May June July August September October November December 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 IICA observed 3rd IICA CSR Day on Gandhi Jayanti with a Special Address by the DG & CEO to Participants of the IICA Certified CSR Professional Programme ahead of NCCSR 2026 (05-October 2026) Insolvency and Bankruptcy Code has st
+- Mapped learning areas to review: company law, MCA advisories, CSR and corporate governance, IBC awareness
+- Current page excerpt: PIB Press Information Bureau Government of India English Releases January February March April May June July August September October November December 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 Minister of State for Coal and Mines inaugurates Third National Conference and Exhibition on Corporate Social Responsibility (NCCSR 2026) (10-October 2026) Third National Conference and Exhibition on Corporate Social Responsibil
+- **Detected text differences (for review only):**
+```text
+- 2010 2009 2008 2007 2006 2005 2004 2003 IICA observed 3rd IICA CSR Day on Gandhi
++ 2010 2009 2008 2007 2006 2005 2004 2003 Minister of State for Coal and Mines inaugurates Third National Conference and Exhibition on Corporate Social Responsibility (NCCSR 2026) (10-October 2026) Third National Conferenc
+- Conduct (NCRBC) 2026 Concludes in New Delhi (18-July 2026) Fourth Edition of IICA’s National Conference on Responsible Business Conduct (NCRBC) 2026 held in New Delhi (17-July 2026) IICA inaugurates it's Second Batch of 
++ Conduct (NCRBC) 2026 Concludes in New Delhi (18-July 2026) Site is designed and hosted by National
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
 | UNCHANGED | US CPA licensure and jurisdiction requirements | NASBA | [Open source](https://nasba.org/licensure/) |
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
@@ -64,7 +98,21 @@ Found
 | UNCHANGED | Microsoft AI and Copilot product documentation | Microsoft Learn | [Open source](https://learn.microsoft.com/en-us/copilot/) |
 | UNCHANGED | Python release and security updates | Python Software Foundation | [Open source](https://www.python.org/downloads/) |
 | UNCHANGED | PostgreSQL database documentation | PostgreSQL Global Development Group | [Open source](https://www.postgresql.org/docs/) |
-| UNCHANGED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+| CHANGED — REVIEW REQUIRED | German learning curriculum | Deutsche Welle | [Open source](https://learngerman.dw.com/) |
+
+### Review required — German learning curriculum
+- Previous page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- Mapped learning areas to review: German, pronunciation, listening, conversation
+- Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
+- **Detected text differences (for review only):**
+```text
+- For teachers New every day: our latest content Ein Segelboot, eine Familie – und eine Mission
++ For teachers New every day: our latest content Katzenliebe seit Jahrtausenden Katzen faszinieren Menschen seit Jahrtausenden. Mal galten sie als heilige Tiere, mal fürchtete man sie. B1 | 29.12.2026 Ich möchte …: Gute Vo
+- bei anderen Produkten so machen? B1 | 18.12.2026 Keine Arbeit mehr bei Ford in Köln? Ford will bald keine Autos mehr in Köln herstellen. Viele könnten ihre Arbeit verlieren. Was heißt das für die Menschen? B2 | 16.12.202
++ bei anderen Produkten so machen? B1 | 18.12.2026 Nicos Weg now available in Kiswahili! The new
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNAVAILABLE | German learning exercises | Goethe-Institut | [Open source](https://www.goethe.de/en/spr/ueb.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
 | CHANGED — REVIEW REQUIRED | French video-based learning | TV5MONDE | [Open source](https://apprendre.tv5monde.com/) |
@@ -75,23 +123,32 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- B2 avancé OK Collection Première classe Série d'exercices Vocabulaire : les meubles et les couleurs Série d'exercices Grammaire : le présent de l'indicatif
-+ B2 avancé OK Collection Première classe Série d'exercices Noël Série d'exercices Grammaire : le passé composé des
-- et les couleurs Série d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit
-+ Série d'exercices Noël Série d'exercices Grammaire : le passé composé des verbes en -er Collection Adomania, vies de collégiens Le site gratuit
-- d'exercices Grammaire : le présent de l'indicatif Collection 7 rue du rendez-vous Le site gratuit pour améliorer facilement sa compréhension
-+ le passé composé des verbes en -er Collection Adomania, vies de collégiens Le site gratuit pour améliorer facilement sa compréhension
-- français, du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des
-+ français, du niveau débutant au niveau avancé. Recommandé Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cameroun. APPRENDRE EV@LANG Quel est votre niv
-- du niveau débutant au niveau avancé. Recommandé Emblèmes Belgique Le coq hardi, le chant des Wallons, l'iris bruxellois, la gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Quèsaco Sur
-+ et disponible partout dans le monde ! Emblèmes France La Marseillaise, le coq, Liberté, égalité fraternité... Découvrez les emblèmes de la République française Serious
+- français, du niveau débutant au niveau avancé. Recommandé Contes africains Cinq contes venus de Côte d'Ivoire,
++ français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou courir la galipote... Qu'est-ce que ça veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak
+- Congo, du Sénégal, du Mali et du Cameroun. APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'application APPRENDRE EV@LANG, conçue par l’AUF et Fran
++ Congo, du Sénégal, du Mali et du Cameroun. Quèsaco Sur un ton décalé, drôle et moderne,
+- français une langue vivante et en constante évolution. Emblèmes Belgique Le coq hardi, le chant des
++ français une langue vivante et en constante évolution. Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! La famil
+- gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur table
++ gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Partenaires Apprenez le français plus facilement avec l’application
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
-  - Fetch issue: HTTPError: HTTP Error 418: 
+| CHANGED — REVIEW REQUIRED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+
+### Review required — Bilingual dictionaries
+- Previous page excerpt: English to French, Italian, German & Spanish Dictionary - WordReference.com Language Forums Direct Links to English Dictionaries Spanish-English dictionary French: Dictionnaire anglais-français Italian: Dizionario inglese-italiano Portuguese: Dicionário inglês-português German: Wörterbuch Englisch-Deutsch Dutch: Engels-Nederlands Woordenboek Swedish: Engelsk-Svenska Ordbok Icelandic: Ensk-íslensk orðabók Russian: Англо-русский словарь Polish: Słownik angielsko-polski Romanian: Dicţionar englez-r
+- Mapped learning areas to review: German-English, Spanish-English, French-English, idioms
+- Current page excerpt: English to French, Italian, German & Spanish Dictionary - WordReference.com Language Forums Direct Links to English Dictionaries Spanish-English dictionary French: Dictionnaire anglais-français Italian: Dizionario inglese-italiano Portuguese: Dicionário inglês-português German: Wörterbuch Englisch-Deutsch Dutch: Engels-Nederlands Woordenboek Swedish: Engelsk-Svenska Ordbok Icelandic: Ensk-íslensk orðabók Russian: Англо-русский словарь Polish: Słownik angielsko-polski Romanian: Dicţionar englez-r
+- **Detected text differences (for review only):**
+```text
+- English-French French-English French-Spanish French: conjugations English-Italian Italian-English Italian-Spanish Italian definition Italian: conjugations Català: definició English-German German-English German-Spanish En
++ English-French French-English French-Spanish French: conjugations English-Italian Italian-English Italian-Spanish Italian: conjugations Català: definició English-German German-English German-Spanish English-Dutch
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -100,16 +157,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.167 Übersetzungen – 2.591 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.321.167 Übersetzungen – 2.591 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:04 print to photoset sth. etw. [Akk.] im Lichtsatz herstellen nit dep 08:04 constr. to mix sth. [cement] etw. [Akk.] anmachen [Mörtel] nit dep 07:44 performative {
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:27 tech. hexagon slotted castle nut [high form] [ISO 7036] Kronenmutter {f} [hohe Form] [DIN 935/ISO 7036] pol joe 10:25 (as) still as a mouse {adj} {adv} mucksmäu
-- [Akk.] anmachen [Mörtel] nit dep 07:44 performative {adj} [pej.] [made or done for show] showmäßig [pej.] [aufgesetzt, aufmerksamkeitshaschend] pol jpx 07:42 gastr. dining table for staff
-+ joe 10:25 (as) still as a mouse {adj} {adv} mucksmäuschenstill eve joe 09:51 Don't get sassy with me. Werd (mir) nicht frech! [ugs.] pol Wen 09:40 theatre Christmas pageant Weihnachtsspiel {n}
-- done for show] showmäßig [pej.] [aufgesetzt, aufmerksamkeitshaschend] pol jpx 07:42 gastr. dining table for staff [e.g. in the kitchen of a restaurant] Personaltisch {m}
-+ with me. Werd (mir) nicht frech! [ugs.] pol Wen 09:40 theatre Christmas pageant Weihnachtsspiel {n} pol eve 07:59 person in search of advice Rat Suchender {m} pol
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.254 Übersetzungen – 2.557 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.321.254 Übersetzungen – 2.557 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:27 tech. hexagon slotted castle nut [high form] [ISO 7036] Kronenmutter {f} [hohe Form] [DIN 935/ISO 7036] pol joe 10:25 (as) still as a mouse
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:28 fish T Reopened! elephant-nose cichlid [Nimbochromis linni, syy.: Haplochromis linni] Rüssel-Polystigma {m} pol Pra Wen 09:21 to course through sich
+- Kronenmutter {f} [hohe Form] [DIN 935/ISO 7036] pol joe 10:25 (as) still as a mouse {adj} {adv} mucksmäuschenstill eve joe 09:51 Don't get
++ [Nimbochromis linni, syy.: Haplochromis linni] Rüssel-Polystigma {m} pol Pra Wen 09:21 to course through sich [Akk.] breitmachen [ugs.] nit dep 08:10 on fleek {adj} [Am.] [millennial slang] [stylish] todschick [ugs.] pol
+- joe 10:25 (as) still as a mouse {adj} {adv} mucksmäuschenstill eve joe 09:51 Don't get sassy with me. Werd (mir) nicht frech! [ugs.] pol Wen 09:40 theatre Christmas pageant Weihnachtsspiel
++ breitmachen [ugs.] nit dep 08:10 on fleek {adj} [Am.] [millennial slang] [stylish] todschick [ugs.] pol jpx 08:10 on fleek {adj} [Am.]
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
