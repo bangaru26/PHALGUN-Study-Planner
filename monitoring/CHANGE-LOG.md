@@ -1,10 +1,10 @@
 # PHALGUN Source Change Log
 
-Last check: 2026-12-30T09:35:36+00:00 (UTC)
+Last check: 2026-12-31T09:36:58+00:00 (UTC)
 
 **Important:** a page fingerprint change is a review flag, not proof that a rule changed. An unchanged fingerprint means only that this fetched page looked the same as the previous successful check. Check official notices, effective dates, jurisdiction and affected lessons before changing learning content.
 
-Summary: 8 changed; 43 unchanged; 0 baseline; 9 unavailable.
+Summary: 9 changed; 41 unchanged; 0 baseline; 10 unavailable.
 
 | Status | Topic | Authority | Check |
 |---|---|---|---|
@@ -12,28 +12,28 @@ Summary: 8 changed; 43 unchanged; 0 baseline; 9 unavailable.
 | UNCHANGED | GST law and notifications | CBIC | [Open source](https://cbic-gst.gov.in/) |
 | UNAVAILABLE | Indian company law and filings | Ministry of Corporate Affairs | [Open source](https://www.mca.gov.in/content/mca/global/en/home.html) |
   - Fetch issue: HTTPError: HTTP Error 403: Forbidden
-| CHANGED — REVIEW REQUIRED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+| UNCHANGED | Indian income tax | Income Tax Department | [Open source](https://www.incometax.gov.in/iec/foportal/) |
+| CHANGED — REVIEW REQUIRED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 
-### Review required — Indian income tax
-- Previous page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December 2026, 08:00 Hrs. onwards, our support lines will operate 24x7 until 23:59 Hrs. on 31st December 2026. Tax Infor
-- Mapped learning areas to review: income tax, TDS/TCS, tax compliance
-- Current page excerpt: Home | Income Tax Department Skip to main content Call Us e-filing and Centralized Processing Center e-Filing of Income Tax Return or Forms and other value added services & Intimation, Rectification, Refund and other Income Tax Processing Related Queries 1800 103 0025 (or) 1800 419 0025 +91-80-46122000 +91-80-61464700 10:00 hrs - 18:00 hrs (26th and 27th December'26) From 28th December 2026, 08:00 Hrs. onwards, our support lines will operate 24x7 until 23:59 Hrs. on 31st December 2026. Tax Infor
+### Review required — Accounting, audit and Indian professional guidance
+- Previous page excerpt: ICAI - The Institute of Chartered Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics Right to Information Act Annual Report Year Books - ICAI Committees Standing Non Standing Directorate Others Secretary to the Committee Members Council Guidelines Courses offered by ICAI Empanelment Examination Funds/ Awards Members - FAQs Placements Regulatory Students Announcements BoS Knowledge Portal Chartered Accountancy Course Examination Students - FAQs
+- Mapped learning areas to review: accounting, audit, professional guidance
+- Current page excerpt: Skip to main content Loading home … ICAI Assistant Coming soon You’ll soon be able to ask ICAI Assistant questions here. ICAI Assistant – Coming soon ICAI – The Institute of Chartered Accountants of India The Institute of Chartered Accountants of India (Set up by an Act of Parliament) Advancing the accounting profession through excellence, integrity and knowledge. Supporting members and students at every stage of their journey. icai[at]icai[dot]in +91-11-39893989 ICAI Bhawan, Indraprastha Marg, 
 - **Detected text differences (for review only):**
 ```text
-- Stay ahead with real-time notifications and critical announcements 16 Dec 2026 News Circular CBDT has notified the
-+ Stay ahead with real-time notifications and critical announcements 29 Dec 2026 News Circular CBDT, through the Directorate
-- and critical announcements 16 Dec 2026 News Circular CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026,
-+ and critical announcements 29 Dec 2026 News Circular CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission
-- Dec 2026 News Circular CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C
-+ Directorate of Income Tax (Systems), has notified the procedure for registration and submission of statements reporting crypto-asset transactions in Form No. 167, under Section 509 of the Income-tax Act, 2025, read with 
-- 2026 News Circular CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C and 281D and
-+ No. 167, under Section 509 of the Income-tax Act, 2025, read with Rule 243 of the Income-tax Rules, 2026, vide Notification No. 5 of 2026
-- has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C and 281D and Forms 173C and 173D for annual reporting by foreign companies claiming tax exemption and specified data centres, vide Notif
-+ with Rule 243 of the Income-tax Rules, 2026, vide Notification No. 5 of 2026 dated 14th
+- ICAI - The Institute of Chartered Accountants of India Toggle
++ Skip to main content Loading home … ICAI Assistant Coming soon You’ll soon be able to ask ICAI Assistant questions here. ICAI Assistant – Coming soon ICAI – The Institute of Chartered Accountants of India The
+- - The Institute of Chartered Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network
++ – The Institute of Chartered Accountants of India The Institute of Chartered Accountants of India (Set up by an Act of Parliament) Advancing the accounting profession through excellence, integrity and knowledge. Supporti
+- of Chartered Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics
++ English English ✓ हिन्दी Search ICAI Menu Home About About us Executive Member's Profile President Vice
+- Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics Right to
++ English ✓ हिन्दी Search ICAI Menu Home About About us Executive Member's Profile President Vice - President Secretary Past Presidents The Council Committees / Directorates Right to Information
+- Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics Right to Information Act Annual Report Year Books
++ Vice - President Secretary Past Presidents The Council Committees / Directorates Right to Information Act Annual Report Year Books
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
-| UNCHANGED | Accounting, audit and Indian professional guidance | ICAI | [Open source](https://www.icai.org/) |
 | UNCHANGED | IFRS accounting standards | IFRS Foundation | [Open source](https://www.ifrs.org/issued-standards/list-of-standards/) |
 | UNCHANGED | CMA USA | Institute of Management Accountants | [Open source](https://www.imanet.org/ima-certifications/cma-certification) |
 | UNCHANGED | Microsoft Excel | Microsoft Support | [Open source](https://support.microsoft.com/excel) |
@@ -46,10 +46,10 @@ Summary: 8 changed; 43 unchanged; 0 baseline; 9 unavailable.
 - Current page excerpt: What’s New in Python — Python 3.15.3 documentation Theme Auto Light Dark Previous topic Python Documentation contents Next topic What’s new in Python 3.15 This page Report a bug Improve this page Show source Navigation index modules | next | previous | Python » 3.15.3 documentation » What’s New in Python | Theme Auto Light Dark | What’s New in Python ¶ The “What’s New in Python” series of essays takes tours through the most important changes between major Python versions. They are a “must read” 
 - **Detected text differences (for review only):**
 ```text
-- non-profit corporation. Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created
-+ non-profit corporation. Please donate. Last updated on Dec 30, 2026 (07:26 UTC). Found a bug ? Created
-- Please donate. Last updated on Dec 29, 2026 (09:17 UTC). Found a bug ? Created using Sphinx
-+ Please donate. Last updated on Dec 30, 2026 (07:26 UTC). Found a bug ? Created using Sphinx
+- non-profit corporation. Please donate. Last updated on Dec 30, 2026 (07:26 UTC). Found a bug ? Created
++ non-profit corporation. Please donate. Last updated on Dec 31, 2026 (07:41 UTC). Found a bug ? Created
+- Please donate. Last updated on Dec 30, 2026 (07:26 UTC). Found a bug ? Created using Sphinx
++ Please donate. Last updated on Dec 31, 2026 (07:41 UTC). Found a bug ? Created using Sphinx
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -59,22 +59,28 @@ Summary: 8 changed; 43 unchanged; 0 baseline; 9 unavailable.
 | UNCHANGED | Income-tax Act, Rules and CBDT notifications | Income Tax Department / CBDT | [Open source](https://www.incometaxindia.gov.in/notifications) |
 | UNAVAILABLE | Indian accounting standards and implementation guidance | ICAI Accounting Standards Board | [Open source](https://asb.icai.org/) |
   - Fetch issue: URLError: <urlopen error timed out>
-| UNCHANGED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
-| CHANGED — REVIEW REQUIRED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
+| CHANGED — REVIEW REQUIRED | Indian Accounting Standards (Ind AS) compendium | ICAI | [Open source](https://www.icai.org/post/compendium-of-indian-accounting-standards) |
 
-### Review required — Ministry of Corporate Affairs public announcements
-- Previous page excerpt: PIB Press Information Bureau Government of India English Releases January February March April May June July August September October November December 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 IICA observed 3rd IICA CSR Day on Gandhi Jayanti with a Special Address by the DG & CEO to Participants of the IICA Certified CSR Professional Programme ahead of NCCSR 2026 (05-October 2026) Insolvency and Bankruptcy Code has st
-- Mapped learning areas to review: company law, MCA advisories, CSR and corporate governance, IBC awareness
-- Current page excerpt: PIB Press Information Bureau Government of India English Releases January February March April May June July August September October November December 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 Minister of State for Coal and Mines inaugurates Third National Conference and Exhibition on Corporate Social Responsibility (NCCSR 2026) (10-October 2026) Third National Conference and Exhibition on Corporate Social Responsibil
+### Review required — Indian Accounting Standards (Ind AS) compendium
+- Previous page excerpt: ICAI - The Institute of Chartered Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics Right to Information Act Annual Report Year Books - ICAI Committees Standing Non Standing Directorate Others Secretary to the Committee Members Council Guidelines Courses offered by ICAI Empanelment Examination Funds/ Awards Members - FAQs Placements Regulatory Students Announcements BoS Knowledge Portal Chartered Accountancy Course Examination Students - FAQs
+- Mapped learning areas to review: Ind AS, financial statements, disclosures and accounting policies
+- Current page excerpt: Skip to main content Loading post … ICAI Assistant Coming soon You’ll soon be able to ask ICAI Assistant questions here. ICAI Assistant – Coming soon The Institute of Chartered Accountants of India (ICAI) The Institute of Chartered Accountants of India (Set up by an Act of Parliament) Accessibility A− A A+ Help English English ✓ हिन्दी Search ICAI Menu Home About About us Executive Member's Profile President Vice - President Secretary Past Presidents The Council Committees / Directorates Right t
 - **Detected text differences (for review only):**
 ```text
-- 2010 2009 2008 2007 2006 2005 2004 2003 IICA observed 3rd IICA CSR Day on Gandhi
-+ 2010 2009 2008 2007 2006 2005 2004 2003 Minister of State for Coal and Mines inaugurates Third National Conference and Exhibition on Corporate Social Responsibility (NCCSR 2026) (10-October 2026) Third National Conferenc
-- Conduct (NCRBC) 2026 Concludes in New Delhi (18-July 2026) Fourth Edition of IICA’s National Conference on Responsible Business Conduct (NCRBC) 2026 held in New Delhi (17-July 2026) IICA inaugurates it's Second Batch of 
-+ Conduct (NCRBC) 2026 Concludes in New Delhi (18-July 2026) Site is designed and hosted by National
+- ICAI - The Institute of Chartered Accountants of India Toggle
++ Skip to main content Loading post … ICAI Assistant Coming soon You’ll soon be able to ask ICAI Assistant questions here. ICAI Assistant – Coming soon The Institute of Chartered Accountants of India (ICAI)
+- - The Institute of Chartered Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network
++ soon The Institute of Chartered Accountants of India (ICAI) The Institute of Chartered Accountants of India (Set up by an Act of Parliament) Accessibility A− A A+ Help English English ✓ हिन्दी Search ICAI Menu Home About
+- of Chartered Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics
++ English English ✓ हिन्दी Search ICAI Menu Home About About us Executive Member's Profile President Vice
+- Accountants of India Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics Right to
++ English ✓ हिन्दी Search ICAI Menu Home About About us Executive Member's Profile President Vice - President Secretary Past Presidents The Council Committees / Directorates Right to Information
+- Toggle navigation Home Overview About ICAI The Council ICAI Network Key Statistics Right to Information Act Annual Report Year Books
++ Vice - President Secretary Past Presidents The Council Committees / Directorates Right to Information Act Annual Report Year Books
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
+| UNCHANGED | Ministry of Corporate Affairs public announcements | Press Information Bureau, Government of India | [Open source](https://www.pib.gov.in/newsite/pmreleases.aspx?lang=2&mincode=66&reg=48) |
 | UNCHANGED | US CPA exam and accounting profession | AICPA | [Open source](https://www.aicpa-cima.com/resources/landing/cpa-exam) |
 | UNCHANGED | US CPA licensure and jurisdiction requirements | NASBA | [Open source](https://nasba.org/licensure/) |
 | UNCHANGED | Enrolled Agent and Special Enrollment Examination | Internal Revenue Service | [Open source](https://www.irs.gov/tax-professionals/enrolled-agents) |
@@ -106,10 +112,10 @@ Found
 - Current page excerpt: LEARN GERMAN Learn German Toggle navigation Home Placement Test Beginners Fortgeschrittene Profis Artikeltrainer Vocabulary Overview Grammar Overview Vocabulary Trainer Help Language My Profile Login Logout Learn German free online With Deutsche Welle's mobile courses, you can learn German easily and free of charge. Whether you are a beginner or highly proficient, this is where you will find German courses. You can also learn German with the news or music - from level A1 to C1. For German teache
 - **Detected text differences (for review only):**
 ```text
-- For teachers New every day: our latest content Ein Segelboot, eine Familie – und eine Mission
-+ For teachers New every day: our latest content Katzenliebe seit Jahrtausenden Katzen faszinieren Menschen seit Jahrtausenden. Mal galten sie als heilige Tiere, mal fürchtete man sie. B1 | 29.12.2026 Ich möchte …: Gute Vo
-- bei anderen Produkten so machen? B1 | 18.12.2026 Keine Arbeit mehr bei Ford in Köln? Ford will bald keine Autos mehr in Köln herstellen. Viele könnten ihre Arbeit verlieren. Was heißt das für die Menschen? B2 | 16.12.202
-+ bei anderen Produkten so machen? B1 | 18.12.2026 Nicos Weg now available in Kiswahili! The new
+- For teachers New every day: our latest content Katzenliebe seit Jahrtausenden Katzen faszinieren Menschen seit Jahrtausenden.
++ For teachers New every day: our latest content Mit einem Schausteller auf dem Jahrmarkt Der Bremer Mark Heine hat sich für den Beruf des Schaustellers entschieden. Auf Jahrmärkten unterhält er die Menschen. B2 | 30.12.20
+- Charakter. Unterwegs mit einem Tourguide. C1 | 22.12.2026 Das Pfandsystem kann mehr Bis zu 25 Cent bekommt man im Supermarkt für eine leere Flasche. Könnte man das auch bei anderen Produkten so machen? B1 | 18.12.2026 Ni
++ Charakter. Unterwegs mit einem Tourguide. C1 | 22.12.2026 Nicos Weg now available in Kiswahili! The new
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -123,32 +129,23 @@ Found
 - Current page excerpt: Apprendre le français FLE gratuitement, cours de français avec TV5MONDE Aller au contenu principal TV5MONDE+ Info EDU TV5MONDE EDU : apprendre 4,8 ★ · Gratuit · Google Play Installer × TV5Monde Edu Main navigation Voir un niveau Niveaux A1 Débutant A2 Élémentaire B1 Intermédiaire B2 Avancé Test de niveau Explorer Faire des exercices Thèmes Culture, littérature et francophonie A1 A2 B1 B2 Droits humains B1 B2 Gastronomie, mode A2 B1 B2 Information, géopolitique et histoire A1 A2 B1 B2 Sciences, i
 - **Detected text differences (for review only):**
 ```text
-- français, du niveau débutant au niveau avancé. Recommandé Contes africains Cinq contes venus de Côte d'Ivoire,
-+ français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou courir la galipote... Qu'est-ce que ça veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak
-- Congo, du Sénégal, du Mali et du Cameroun. APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'application APPRENDRE EV@LANG, conçue par l’AUF et Fran
-+ Congo, du Sénégal, du Mali et du Cameroun. Quèsaco Sur un ton décalé, drôle et moderne,
-- français une langue vivante et en constante évolution. Emblèmes Belgique Le coq hardi, le chant des
-+ français une langue vivante et en constante évolution. Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur tablette ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! La famil
-- gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! La dictée d'Archibald (Mots d'ailleurs) Archi simple et ludique, essayez-la ! Bibliothèque numérique N'achetez plus vos classiques, lisez-les sur table
-+ gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Partenaires Apprenez le français plus facilement avec l’application
+- français, du niveau débutant au niveau avancé. Recommandé Les expressions d'Archibald Faire le cacou, motamoter ou
++ français, du niveau débutant au niveau avancé. Recommandé Quèsaco Sur un ton décalé, drôle et moderne, « Quèsaco » répond aux questions que l'on se pose devant une peinture. Bibliothèque numérique N'achetez plus vos clas
+- veut dire ? Archibald vous dit tout ! Serious game Jouez à « Datak » et devenez un pro du big data ! Contes africains Cinq contes venus de Côte d'Ivoire, de République Démocratique du Congo, du Sénégal, du Mali et du Cam
++ veut dire ? Archibald vous dit tout ! La famille tout écran Une famille connectée et
+- gestion des écrans vous invite chez elle ! APPRENDRE EV@LANG Quel est votre niveau à l'écrit et à l'oral en français ? Testez gratuitement vos compétences grâce à l'application APPRENDRE EV@LANG, conçue par l’AUF et Fran
++ gestion des écrans vous invite chez elle ! Emblèmes France La Marseillaise, le coq, Liberté, égalité
+- fraternité... Découvrez les emblèmes de la République française TV5MONDE+ Regardez des films, des séries et des reportages gratuitement sur TV5MONDE+, la plateforme de vidéos en français, sous-titrées en 5 langues et dis
++ fraternité... Découvrez les emblèmes de la République française Emblèmes Belgique Le coq hardi, le chant des
+- gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Partenaires Apprenez le français plus facilement avec l’application
++ gaillarde wallonne... Découvrez les emblèmes de Wallonie-Bruxelles ! Serious game Jouez à « Datak » et devenez un pro du big data ! Destination francophonie Chaque semaine, découvrez celles et ceux qui font du français u
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
 | UNCHANGED | French grammar and vocabulary | Lawless French | [Open source](https://www.lawlessfrench.com/) |
 | UNCHANGED | Spanish grammar and vocabulary | Lawless Spanish | [Open source](https://www.lawlessspanish.com/) |
-| CHANGED — REVIEW REQUIRED | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
-
-### Review required — Bilingual dictionaries
-- Previous page excerpt: English to French, Italian, German & Spanish Dictionary - WordReference.com Language Forums Direct Links to English Dictionaries Spanish-English dictionary French: Dictionnaire anglais-français Italian: Dizionario inglese-italiano Portuguese: Dicionário inglês-português German: Wörterbuch Englisch-Deutsch Dutch: Engels-Nederlands Woordenboek Swedish: Engelsk-Svenska Ordbok Icelandic: Ensk-íslensk orðabók Russian: Англо-русский словарь Polish: Słownik angielsko-polski Romanian: Dicţionar englez-r
-- Mapped learning areas to review: German-English, Spanish-English, French-English, idioms
-- Current page excerpt: English to French, Italian, German & Spanish Dictionary - WordReference.com Language Forums Direct Links to English Dictionaries Spanish-English dictionary French: Dictionnaire anglais-français Italian: Dizionario inglese-italiano Portuguese: Dicionário inglês-português German: Wörterbuch Englisch-Deutsch Dutch: Engels-Nederlands Woordenboek Swedish: Engelsk-Svenska Ordbok Icelandic: Ensk-íslensk orðabók Russian: Англо-русский словарь Polish: Słownik angielsko-polski Romanian: Dicţionar englez-r
-- **Detected text differences (for review only):**
-```text
-- English-French French-English French-Spanish French: conjugations English-Italian Italian-English Italian-Spanish Italian definition Italian: conjugations Català: definició English-German German-English German-Spanish En
-+ English-French French-English French-Spanish French: conjugations English-Italian Italian-English Italian-Spanish Italian: conjugations Català: definició English-German German-English German-Spanish English-Dutch
-```
-- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
-
+| UNAVAILABLE | Bilingual dictionaries | WordReference | [Open source](https://www.wordreference.com/) |
+  - Fetch issue: HTTPError: HTTP Error 418: 
 | CHANGED — REVIEW REQUIRED | German-English dictionary | dict.cc | [Open source](https://www.dict.cc/) |
 
 ### Review required — German-English dictionary
@@ -157,16 +154,16 @@ Found
 - Current page excerpt: dict.cc | Wörterbuch Englisch-Deutsch | Alle Sprachen EN SV IS RU RO FR SK IT NL UK ES LA PT FI HU NO BG HR CS DA TR PL EO SR SQ EL BS | FR SK IT ES IS NL RO HU PL SV RU UK NO FI SQ DA CS PT HR LA BG EO TR SR BS EL dict.cc Deutsch-Englisch-Wörterbuch Online-Wörterbuch Englisch-Deutsch: Begriff hier eingeben! äöüß... DE <> EN DE –> EN EN –> DE ----- DE <> EN ----- DE <> BG DE <> BS DE <> CS DE <> DA DE <> EL DE <> EO DE <> ES DE <> FI DE <> FR DE <> HR DE <> HU DE <> IS DE <> IT DE <> LA DE <> NL
 - **Detected text differences (for review only):**
 ```text
-- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit
-+ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.254 Übersetzungen – 2.557 neu – 99,8% verifiziert Zeit
-- | Z Zuletzt verifizierte Übersetzungen 1.321.206 Übersetzungen – 2.566 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-+ | Z Zuletzt verifizierte Übersetzungen 1.321.254 Übersetzungen – 2.557 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
-- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 10:27 tech. hexagon slotted castle nut [high form] [ISO 7036] Kronenmutter {f} [hohe Form] [DIN 935/ISO 7036] pol joe 10:25 (as) still as a mouse
-+ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:28 fish T Reopened! elephant-nose cichlid [Nimbochromis linni, syy.: Haplochromis linni] Rüssel-Polystigma {m} pol Pra Wen 09:21 to course through sich
-- Kronenmutter {f} [hohe Form] [DIN 935/ISO 7036] pol joe 10:25 (as) still as a mouse {adj} {adv} mucksmäuschenstill eve joe 09:51 Don't get
-+ [Nimbochromis linni, syy.: Haplochromis linni] Rüssel-Polystigma {m} pol Pra Wen 09:21 to course through sich [Akk.] breitmachen [ugs.] nit dep 08:10 on fleek {adj} [Am.] [millennial slang] [stylish] todschick [ugs.] pol
-- joe 10:25 (as) still as a mouse {adj} {adv} mucksmäuschenstill eve joe 09:51 Don't get sassy with me. Werd (mir) nicht frech! [ugs.] pol Wen 09:40 theatre Christmas pageant Weihnachtsspiel
-+ breitmachen [ugs.] nit dep 08:10 on fleek {adj} [Am.] [millennial slang] [stylish] todschick [ugs.] pol jpx 08:10 on fleek {adj} [Am.]
+- X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.254 Übersetzungen – 2.557 neu – 99,8% verifiziert Zeit
++ X | Y | Z Zuletzt verifizierte Übersetzungen 1.321.300 Übersetzungen – 2.550 neu – 99,8% verifiziert Zeit
+- | Z Zuletzt verifizierte Übersetzungen 1.321.254 Übersetzungen – 2.557 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
++ | Z Zuletzt verifizierte Übersetzungen 1.321.300 Übersetzungen – 2.550 neu – 99,8% verifiziert Zeit Englisch Deutsch Geprüft
+- – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 09:28 fish T Reopened! elephant-nose cichlid [Nimbochromis linni, syy.: Haplochromis linni] Rüssel-Polystigma {m} pol Pra Wen 09:21 to course through sich [Akk.] brei
++ – 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:10 archi. pampre Blumengewinde {n} [veraltet] [geh.] [Weingirlande]
+- through sich [Akk.] breitmachen [ugs.] nit dep 08:10 on fleek {adj} [Am.] [millennial slang] [stylish] todschick [ugs.] pol jpx 08:10 on fleek {adj} [Am.] [millennial slang] [excellent] phänomenal pol jpx 08:09 theatre s
++ 99,8% verifiziert Zeit Englisch Deutsch Geprüft von 08:10 archi. pampre Blumengewinde {n} [veraltet] [geh.] [Weingirlande] pol jpx 08:09 acad. Scandinavianist Skandinavist {m} pol
+- [Am.] [millennial slang] [excellent] phänomenal pol jpx 08:09 theatre set piece [component of scenery] Kulisse {f} [Einzelteil der Bühnendekoration] pol jpx Voice: Düsseldorf Airport by fallboygo gleich
++ Blumengewinde {n} [veraltet] [geh.] [Weingirlande] pol jpx 08:09 acad. Scandinavianist Skandinavist {m} pol jpx 08:08 spreathed {adj} [Br.] [regional] spröde [Haut] pol jpx 08:08 sports target man [soccer] Zielspieler {m
 ```
 - **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
 
@@ -178,7 +175,27 @@ Found
 | UNCHANGED | Institute of Risk Management qualifications and syllabi | Institute of Risk Management (IRM) | [Open source](https://www.theirm.org/qualifications/) |
 | UNCHANGED | Certified Internal Auditor (CIA) certification and exam syllabus | The Institute of Internal Auditors (The IIA) | [Open source](https://www.theiia.org/en/certifications/cia/) |
 | UNCHANGED | Certification in Risk Management Assurance (CRMA) | The Institute of Internal Auditors (The IIA) | [Open source](https://www.theiia.org/en/certifications/crma/) |
-| UNCHANGED | Certified Information Security Manager (CISM) exam content outline | ISACA | [Open source](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) |
+| CHANGED — REVIEW REQUIRED | Certified Information Security Manager (CISM) exam content outline | ISACA | [Open source](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) |
+
+### Review required — Certified Information Security Manager (CISM) exam content outline
+- Previous page excerpt: CISM® Exam Content Outline Renew your ISACA membership and review your CPE hours by 31 December to stay active in 2027. GO TO MyISACA Back Shop Cart () Get support Sign In Credentialing Membership Enterprise Partnerships Training and Events Resources Need help? Get support © 2026 ISACA Certifications CISA – Certified Information Systems Auditor AAIA – Advanced in AI Audit CISM – Certified Information Security Manager AAISM – Advanced in AI Security Management CRISC – Certified in Risk and Inform
+- Mapped learning areas to review: CISM governance, information security risk management, security programme, incident management
+- Current page excerpt: CISM® Exam Content Outline Renew your ISACA membership and review your CPE hours by 31 December to stay active in 2027. GO TO MyISACA Back Shop Cart () Get support Sign In Credentialing Membership Enterprise Partnerships Training and Events Resources Need help? Get support © 2026 ISACA Certifications CISA – Certified Information Systems Auditor AAIA – Advanced in AI Audit CISM – Certified Information Security Manager AAISM – Advanced in AI Security Management CRISC – Certified in Risk and Inform
+- **Detected text differences (for review only):**
+```text
+- Home Credentialing CISM CISM Exam Content Outline CISM What is covered on the CISM exam? The Certified Information Security Manager ®
++ Home Credentialing CISM CISM Exam Content Outline CISM CISM Exam Content Outline The Certified Information Security
+- Outline CISM What is covered on the CISM exam? The Certified Information Security Manager ® (CISM ®
++ Credentialing CISM CISM Exam Content Outline CISM CISM Exam Content Outline The Certified Information Security Manager ® (CISM ®
+- on real-life job practices leveraged by expert professionals. Below are the key domains, subtopics and tasks candidates will be tested on: Domain 1 Information Security Governance Domain 2 Information Security Risk
++ on real-life job practices leveraged by expert professionals. Looking for another language? View all Downloads Job Practice Domains Covered 1. Information Security Governance A—Enterprise Governance Organizational Purpos
+- be tested on: Domain 1 Information Security Governance Domain 2 Information Security Risk Management Domain 3 Information Security Program Domain 4 Incident Management GET YOUR EXAM CANDIDATE GUIDE ACCESS EXAM PREP MATER
++ Job Practice Domains Covered 1. Information Security Governance A—Enterprise Governance Organizational Purpose and Culture Legal, Regulatory, and Contractual
+- and Contractual Requirements Organizational Structures, Roles, and Responsibilities B–INFORMATION SECURITY STRATEGY Information Security Strategy Development Enterprise Architecture Information Governance
++ and Contractual Requirements Organizational Structures, Roles, and Responsibilities B—Information Security Strategy Information Security Strategy Development Enterprise Architecture Information Governance
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 | UNCHANGED | Open textbook resources for accounting | OpenStax | [Open source](https://openstax.org/subjects/business) |
 | UNCHANGED | Open business and accounting textbooks | LibreTexts | [Open source](https://biz.libretexts.org/) |
 | CHANGED — REVIEW REQUIRED | University open course materials | MIT OpenCourseWare | [Open source](https://ocw.mit.edu/) |
@@ -201,7 +218,27 @@ Fingerprint changed, but no word-level difference was isolated.
 | UNCHANGED | Free hands-on data learning | Kaggle Learn | [Open source](https://www.kaggle.com/learn) |
 | UNCHANGED | Tableau official training resources | Tableau | [Open source](https://www.tableau.com/learn/training) |
 | UNCHANGED | SAP official learning journeys | SAP Learning | [Open source](https://learning.sap.com/) |
-| UNCHANGED | CISM certification exam content outline | ISACA | [Open source](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) |
+| CHANGED — REVIEW REQUIRED | CISM certification exam content outline | ISACA | [Open source](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) |
+
+### Review required — CISM certification exam content outline
+- Previous page excerpt: CISM® Exam Content Outline Renew your ISACA membership and review your CPE hours by 31 December to stay active in 2027. GO TO MyISACA Back Shop Cart () Get support Sign In Credentialing Membership Enterprise Partnerships Training and Events Resources Need help? Get support © 2026 ISACA Certifications CISA – Certified Information Systems Auditor AAIA – Advanced in AI Audit CISM – Certified Information Security Manager AAISM – Advanced in AI Security Management CRISC – Certified in Risk and Inform
+- Mapped learning areas to review: CISM, cybersecurity governance, risk management
+- Current page excerpt: CISM® Exam Content Outline Renew your ISACA membership and review your CPE hours by 31 December to stay active in 2027. GO TO MyISACA Back Shop Cart () Get support Sign In Credentialing Membership Enterprise Partnerships Training and Events Resources Need help? Get support © 2026 ISACA Certifications CISA – Certified Information Systems Auditor AAIA – Advanced in AI Audit CISM – Certified Information Security Manager AAISM – Advanced in AI Security Management CRISC – Certified in Risk and Inform
+- **Detected text differences (for review only):**
+```text
+- Home Credentialing CISM CISM Exam Content Outline CISM What is covered on the CISM exam? The Certified Information Security Manager ®
++ Home Credentialing CISM CISM Exam Content Outline CISM CISM Exam Content Outline The Certified Information Security
+- Outline CISM What is covered on the CISM exam? The Certified Information Security Manager ® (CISM ®
++ Credentialing CISM CISM Exam Content Outline CISM CISM Exam Content Outline The Certified Information Security Manager ® (CISM ®
+- on real-life job practices leveraged by expert professionals. Below are the key domains, subtopics and tasks candidates will be tested on: Domain 1 Information Security Governance Domain 2 Information Security Risk
++ on real-life job practices leveraged by expert professionals. Looking for another language? View all Downloads Job Practice Domains Covered 1. Information Security Governance A—Enterprise Governance Organizational Purpos
+- be tested on: Domain 1 Information Security Governance Domain 2 Information Security Risk Management Domain 3 Information Security Program Domain 4 Incident Management GET YOUR EXAM CANDIDATE GUIDE ACCESS EXAM PREP MATER
++ Job Practice Domains Covered 1. Information Security Governance A—Enterprise Governance Organizational Purpose and Culture Legal, Regulatory, and Contractual
+- and Contractual Requirements Organizational Structures, Roles, and Responsibilities B–INFORMATION SECURITY STRATEGY Information Security Strategy Development Enterprise Architecture Information Governance
++ and Contractual Requirements Organizational Structures, Roles, and Responsibilities B—Information Security Strategy Information Security Strategy Development Enterprise Architecture Information Governance
+```
+- **Rule/effective date/lesson impact:** Not yet determined; human or domain-specific verification required.
+
 
 ## What remains unchanged?
 For each source marked **UNCHANGED**, the fetched page text fingerprint matched the previous successful check. This is not a guarantee that every related regulation, product release, linked PDF, or subpage is unchanged.
